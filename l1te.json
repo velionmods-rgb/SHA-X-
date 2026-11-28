@@ -1514,5 +1514,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-11-28T21:03:51+00:00"
+  },
+  {
+    "key": "PNLF-CYJP-SCZ2-ANYE",
+    "discord": "1398961920488509482",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-11-28T21:10:54+00:00"
   }
 ]
