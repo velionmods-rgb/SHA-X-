@@ -1469,5 +1469,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-11-28T17:28:29+00:00"
+  },
+  {
+    "key": "GWCA-DBDP-PFQS-VDS2",
+    "discord": "1552759746803671162",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-11-28T19:42:33+00:00"
   }
 ]
