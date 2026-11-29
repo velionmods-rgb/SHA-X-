@@ -1550,5 +1550,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-11-29T00:12:11+00:00"
+  },
+  {
+    "key": "CXZM-UMA2-RMWB-52NC",
+    "discord": "1134601058354733076",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-11-29T00:29:54+00:00"
   }
 ]
