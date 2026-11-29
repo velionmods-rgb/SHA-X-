@@ -1613,5 +1613,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-11-29T12:21:10+00:00"
+  },
+  {
+    "key": "4ZWE-S2CY-K23A-VPAM",
+    "discord": "1252609023732224020",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-11-29T12:39:49+00:00"
   }
 ]
