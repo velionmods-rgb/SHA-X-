@@ -1649,5 +1649,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-11-29T15:39:37+00:00"
+  },
+  {
+    "key": "WASA-YA2A-EA74-GA54",
+    "discord": "1576636912301641749",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-11-29T16:42:55+00:00"
   }
 ]
