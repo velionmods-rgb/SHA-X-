@@ -1631,5 +1631,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-11-29T12:54:51+00:00"
+  },
+  {
+    "key": "ZVCX-LWSS-9J8P-HT47",
+    "discord": "1554206214311649421",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-11-29T14:17:35+00:00"
   }
 ]
