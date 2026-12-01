@@ -1775,5 +1775,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-11-30T23:19:23+00:00"
+  },
+  {
+    "key": "3U26-PHXR-KZK8-SVC3",
+    "discord": "1073261282666496111",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-12-01T00:04:39+00:00"
   }
 ]
