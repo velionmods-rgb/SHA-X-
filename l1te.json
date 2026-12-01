@@ -1838,5 +1838,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-12-01T21:28:57+00:00"
+  },
+  {
+    "key": "S99H-DPDR-QFVE-9URY",
+    "discord": "964744146545967145",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-12-01T21:51:49+00:00"
   }
 ]
