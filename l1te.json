@@ -1811,5 +1811,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-12-01T17:56:01+00:00"
+  },
+  {
+    "key": "HDPC-5R6G-REAE-93LS",
+    "discord": "1388852768139382875",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-12-01T18:20:19+00:00"
   }
 ]
