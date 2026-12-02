@@ -1910,5 +1910,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-12-02T19:25:41+00:00"
+  },
+  {
+    "key": "SGDR-EQ6W-FG55-DXDP",
+    "discord": "1527997209436487770",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-12-02T19:35:46+00:00"
   }
 ]
