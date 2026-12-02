@@ -703,7 +703,7 @@
     {
       "key": "KJTT-S23M-P10N",
       "discord": "1385315795684556863",
-      "fishing": false,
+      "fishing": true,
       "oil": false,
       "mining": false,
       "lumberjack": false,
