@@ -300,6 +300,14 @@
       "hwid": "5fbbea1722dc2453e89bac72e298c05963ab0c1fb687a12c8cf081be892ebb9f",
       "ipadresse": "",
       "expires": "never"
+    },
+    {
+      "key": "WLQZ-BM4G-ZRSS",
+      "discord": "1342199104314409065",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never"
     }
   ]
 }
