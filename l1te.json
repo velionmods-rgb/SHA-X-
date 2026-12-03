@@ -1928,5 +1928,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-12-03T00:27:30+00:00"
+  },
+  {
+    "key": "BCS3-5ZGT-WXHD-TTKG",
+    "discord": "1525395582812819479",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-12-03T00:32:04+00:00"
   }
 ]
