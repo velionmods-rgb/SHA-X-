@@ -1982,5 +1982,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-12-03T15:06:19+00:00"
+  },
+  {
+    "key": "LECT-NRME-Z735-Y4YF",
+    "discord": "1140595893599490060",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-12-03T16:20:42+00:00"
   }
 ]
