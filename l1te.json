@@ -1937,5 +1937,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-12-03T00:32:04+00:00"
+  },
+  {
+    "key": "QDCD-RZK4-QYYS-35UJ",
+    "discord": "1576486266294239325",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-12-03T02:23:48+00:00"
   }
 ]
