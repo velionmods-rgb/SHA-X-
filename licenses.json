@@ -731,7 +731,7 @@
     {
       "key": "YHBU-W1SB-3KGE",
       "discord": "1570456553843327008",
-      "fishing": false,
+      "fishing": true,
       "oil": false,
       "mining": false,
       "lumberjack": false,
