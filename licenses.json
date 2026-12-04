@@ -732,7 +732,7 @@
       "key": "YHBU-W1SB-3KGE",
       "discord": "1570456553843327008",
       "fishing": true,
-      "oil": false,
+      "oil": true,
       "mining": false,
       "lumberjack": false,
       "trucker": false,
