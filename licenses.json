@@ -717,7 +717,7 @@
     {
       "key": "XYQL-86YF-JNGM",
       "discord": "1505562599603965992",
-      "fishing": false,
+      "fishing": true,
       "oil": true,
       "mining": false,
       "lumberjack": false,
