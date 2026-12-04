@@ -2045,5 +2045,14 @@
     "ipadresse": "",
     "expires": "never",
     "created": "2026-12-04T08:26:21+00:00"
+  },
+  {
+    "key": "URNS-FGXY-G4Y4-UDHW",
+    "discord": "1465297876736282870",
+    "active": true,
+    "hwid": "",
+    "ipadresse": "",
+    "expires": "never",
+    "created": "2026-12-04T09:52:52+00:00"
   }
 ]
