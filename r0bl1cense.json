@@ -340,6 +340,14 @@
       "hwid": "ffa7e2ff0397bddd0402f429aacf066da2c774286e1f69d4b770b3aebf01b05c",
       "ipadresse": "",
       "expires": "never"
+    },
+    {
+      "key": "N8T8-FJ01-3D8U",
+      "discord": "1380556554914500708",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never"
     }
   ]
 }
