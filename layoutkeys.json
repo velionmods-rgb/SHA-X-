@@ -1,1 +1,11 @@
-
+{
+  "users": [
+    {
+      "userid": "DISCORD_USER_ID",
+      "menulicenses": [
+        "MENU-LICENSE-1",
+        "MENU-LICENSE-2"
+      ]
+    }
+  ]
+}
