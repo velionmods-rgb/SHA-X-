@@ -1,4 +1,6 @@
-[
+{
+  "subscriptions": "on",
+  "licenses": [
   {
     "key": "TEST",
     "discord": "595966936307990529",
