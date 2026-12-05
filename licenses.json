@@ -745,7 +745,7 @@
     {
       "key": "7CM1-2DD9-8QWW",
       "discord": "1523222277955522708",
-      "fishing": false,
+      "fishing": true,
       "oil": false,
       "mining": false,
       "lumberjack": false,
