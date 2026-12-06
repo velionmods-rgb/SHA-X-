@@ -2967,6 +2967,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-06T12:48:13+00:00"
+    },
+    {
+      "key": "6XLT-DF56-AQGH-77M6",
+      "discord": "1545493492133011542",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-06T13:09:21+00:00"
     }
   ]
 }
