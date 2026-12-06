@@ -2980,6 +2980,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-06T13:09:21+00:00"
+    },
+    {
+      "key": "KSHK-DDKZ-T24C-BE3D",
+      "discord": "1578605005873750088",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-06T13:13:32+00:00"
     }
   ]
 }
