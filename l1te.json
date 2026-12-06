@@ -1,5 +1,5 @@
 {
-  "subscriptions": "off",
+  "subscriptions": "on",
   "licenses": [
     {
       "key": "TEST",
