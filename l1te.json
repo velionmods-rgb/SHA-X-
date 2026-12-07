@@ -3021,6 +3021,18 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-06T20:09:06+00:00"
+    },
+    {
+      "key": "898Q-51W2-T534-SVLK",
+      "discord": "1323640033462321204",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": ""
     }
   ]
 }
