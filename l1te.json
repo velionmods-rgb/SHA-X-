@@ -3045,6 +3045,18 @@
       "paid": false,
       "subscription": false,
       "layoutkeys": ""
+    },
+    {
+      "key": "EG2C-H30W-I6Y2-L2D6",
+      "discord": "1562554072052277278",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": ""
     }
   ]
 }
