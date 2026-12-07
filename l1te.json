@@ -3057,6 +3057,18 @@
       "paid": false,
       "subscription": false,
       "layoutkeys": ""
+    },
+    {
+      "key": "OY2W-MA2S-6XU8-GAAM",
+      "discord": "1044003462746230866",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": ""
     }
   ]
 }
