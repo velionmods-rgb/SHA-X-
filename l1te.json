@@ -3069,6 +3069,18 @@
       "paid": false,
       "subscription": false,
       "layoutkeys": ""
+    },
+    {
+      "key": "OZ9N-FQW4-TPMF-6MDQ",
+      "discord": "847457790061969508",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": ""
     }
   ]
 }
