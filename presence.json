@@ -1,12 +1,12 @@
 {
-  "updated": 1796749947,
+  "updated": 1796750019,
   "users": {
     "595966936307990529": {
       "rank": "admin",
-      "server": "",
-      "lastSeen": 1796749944,
+      "server": "Unknown",
+      "lastSeen": 1796750016,
       "lastServer": "Unknown",
-      "lastServerAt": 1796749902,
+      "lastServerAt": 1796750016,
       "friends": [
         "1323640033462321204"
       ],
