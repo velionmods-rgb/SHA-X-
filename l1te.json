@@ -3185,6 +3185,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-08T16:55:38+00:00"
+    },
+    {
+      "key": "WZYU-AQK2-2QAD-GHCN",
+      "discord": "1402971399697596446",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-08T17:18:37+00:00"
     }
   ]
 }
