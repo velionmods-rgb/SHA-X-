@@ -1,5 +1,5 @@
 {
-  "updated": 1796754027,
+  "updated": 1796754080,
   "users": {
     "595966936307990529": {
       "rank": "admin",
@@ -4084,6 +4084,18 @@
       "outgoingRequests": [],
       "chatban": false,
       "chatbantime": ""
+    },
+    "1133360714933882992": {
+      "rank": "free",
+      "server": "",
+      "lastSeen": 0,
+      "lastServer": "",
+      "lastServerAt": 0,
+      "chatban": false,
+      "chatbantime": "",
+      "friends": [],
+      "incomingRequests": [],
+      "outgoingRequests": []
     }
   }
 }
