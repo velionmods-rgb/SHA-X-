@@ -2869,7 +2869,7 @@
     {
       "key": "SF6R-LH9H-26TE-RL6W",
       "discord": "991217337577521222",
-      "active": true,
+      "active": false,
       "hwid": "2634dc8f8117747538357eb4178356346317fa0df3595321d88139685a37d9bd",
       "ipadresse": "e43a86bfc82e9a6b7429471263d27c699b030b93cde37a069a19acb3e5de0af8",
       "expires": "never",
