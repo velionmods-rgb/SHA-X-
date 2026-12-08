@@ -1,5 +1,5 @@
 {
-  "updated": 1796774001,
+  "updated": 1796774018,
   "users": {
     "595966936307990529": {
       "rank": "admin",
@@ -11,7 +11,9 @@
         "1323640033462321204"
       ],
       "incomingRequests": [],
-      "outgoingRequests": [],
+      "outgoingRequests": [
+        "1570456553843327008"
+      ],
       "chatban": false,
       "chatbantime": "",
       "profileBanner": "banner_flag_germany",
@@ -4226,7 +4228,9 @@
       "lastServer": "",
       "lastServerAt": 0,
       "friends": [],
-      "incomingRequests": [],
+      "incomingRequests": [
+        "595966936307990529"
+      ],
       "outgoingRequests": [],
       "chatban": false,
       "chatbantime": "",
