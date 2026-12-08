@@ -1,5 +1,5 @@
 {
-  "updated": 1796739837,
+  "updated": 1796739868,
   "users": {
     "595966936307990529": {
       "rank": "admin",
@@ -7,11 +7,11 @@
       "lastSeen": 1796739559,
       "lastServer": "Unknown",
       "lastServerAt": 1796739530,
-      "friends": [],
-      "incomingRequests": [],
-      "outgoingRequests": [
+      "friends": [
         "1323640033462321204"
-      ]
+      ],
+      "incomingRequests": [],
+      "outgoingRequests": []
     },
     "1110137253180751892": {
       "rank": "creator",
@@ -739,10 +739,10 @@
       "lastSeen": 1796739828,
       "lastServer": "Unknown",
       "lastServerAt": 1796739828,
-      "friends": [],
-      "incomingRequests": [
+      "friends": [
         "595966936307990529"
       ],
+      "incomingRequests": [],
       "outgoingRequests": []
     },
     "1324795717503422536": {
