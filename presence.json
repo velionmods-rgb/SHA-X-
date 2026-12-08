@@ -1,5 +1,5 @@
 {
-  "updated": 1796772491,
+  "updated": 1796772560,
   "users": {
     "595966936307990529": {
       "rank": "admin",
@@ -14,8 +14,8 @@
       "outgoingRequests": [],
       "chatban": false,
       "chatbantime": "",
-      "profileBanner": "banner_none",
-      "profileTag": "tag_none"
+      "profileBanner": "banner_flag_france",
+      "profileTag": "tag_premium_37"
     },
     "1110137253180751892": {
       "rank": "creator",
