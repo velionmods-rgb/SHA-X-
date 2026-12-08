@@ -3120,6 +3120,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-08T06:11:42+00:00"
+    },
+    {
+      "key": "DZLC-VHHY-K9AA-EN7E",
+      "discord": "1323660012404346931",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-08T08:52:48+00:00"
     }
   ]
 }
