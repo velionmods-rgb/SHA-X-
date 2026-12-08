@@ -1,17 +1,19 @@
 {
-  "updated": 1796753633,
+  "updated": 1796752914,
   "users": {
     "595966936307990529": {
       "rank": "admin",
-      "server": "",
-      "lastSeen": 1796753630,
+      "server": "Unknown",
+      "lastSeen": 1796752910,
       "lastServer": "Unknown",
-      "lastServerAt": 1796753559,
+      "lastServerAt": 1796752910,
       "friends": [
         "1323640033462321204"
       ],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1110137253180751892": {
       "rank": "creator",
@@ -21,7 +23,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1398961920488509482": {
       "rank": "creator",
@@ -31,7 +35,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1021344132167385118": {
       "rank": "free",
@@ -41,7 +47,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1022514410402631820": {
       "rank": "free",
@@ -51,7 +59,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1024013831690792960": {
       "rank": "free",
@@ -61,7 +71,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1044003462746230866": {
       "rank": "free",
@@ -71,7 +83,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1046484556523524229": {
       "rank": "free",
@@ -81,7 +95,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1052130630860820480": {
       "rank": "free",
@@ -91,7 +107,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1052320419715219486": {
       "rank": "free",
@@ -101,7 +119,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1071360363129479208": {
       "rank": "free",
@@ -111,7 +131,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1073261282666496111": {
       "rank": "free",
@@ -121,7 +143,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1077685959665143968": {
       "rank": "free",
@@ -131,7 +155,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1079081164842745866": {
       "rank": "free",
@@ -141,7 +167,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1092035020509696020": {
       "rank": "free",
@@ -151,7 +179,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1093949709900591105": {
       "rank": "free",
@@ -161,7 +191,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1102567818819547207": {
       "rank": "free",
@@ -171,7 +203,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1114490286937210930": {
       "rank": "free",
@@ -181,7 +215,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1118047935679176774": {
       "rank": "free",
@@ -191,7 +227,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1125800752737173606": {
       "rank": "free",
@@ -201,7 +239,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1128415686876725330": {
       "rank": "free",
@@ -211,7 +251,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1129387492051800176": {
       "rank": "free",
@@ -221,7 +263,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1134601058354733076": {
       "rank": "free",
@@ -231,7 +275,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1140595893599490060": {
       "rank": "free",
@@ -241,7 +287,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1157678146204733510": {
       "rank": "free",
@@ -251,7 +299,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1158275123133034499": {
       "rank": "free",
@@ -261,7 +311,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1161166359644876860": {
       "rank": "free",
@@ -271,7 +323,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1162067900350341200": {
       "rank": "free",
@@ -281,7 +335,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1162390905626579034": {
       "rank": "free",
@@ -291,7 +347,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1165728587001888909": {
       "rank": "free",
@@ -301,7 +359,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1170297309964292180": {
       "rank": "free",
@@ -311,7 +371,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1173766958341169253": {
       "rank": "free",
@@ -321,7 +383,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1174654542663663658": {
       "rank": "free",
@@ -331,7 +395,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1183855451113263195": {
       "rank": "free",
@@ -341,7 +407,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1188192458790674526": {
       "rank": "free",
@@ -351,7 +419,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1188589689725268109": {
       "rank": "free",
@@ -361,7 +431,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1193660343671591024": {
       "rank": "free",
@@ -371,7 +443,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1195417859669622794": {
       "rank": "free",
@@ -381,7 +455,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1203280559418122345": {
       "rank": "free",
@@ -391,7 +467,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1204042853916086312": {
       "rank": "free",
@@ -401,7 +479,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1212017471465193473": {
       "rank": "free",
@@ -411,7 +491,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1212415439414628403": {
       "rank": "free",
@@ -421,7 +503,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1218212550811058206": {
       "rank": "free",
@@ -431,7 +515,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1218570088370802794": {
       "rank": "free",
@@ -441,7 +527,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1219431642452594729": {
       "rank": "free",
@@ -451,7 +539,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1228666901710770236": {
       "rank": "free",
@@ -461,7 +551,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1229835428732076142": {
       "rank": "free",
@@ -471,7 +563,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1231597988808360006": {
       "rank": "free",
@@ -481,7 +575,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1237437802858156065": {
       "rank": "free",
@@ -491,7 +587,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1238345349710745613": {
       "rank": "free",
@@ -501,7 +599,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1246449073205149731": {
       "rank": "free",
@@ -511,7 +611,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1252609023732224020": {
       "rank": "free",
@@ -521,7 +623,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1255888754690883669": {
       "rank": "free",
@@ -531,7 +635,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1259788075601756276": {
       "rank": "free",
@@ -541,7 +647,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1261435604688703538": {
       "rank": "free",
@@ -551,7 +659,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1268874450535846051": {
       "rank": "free",
@@ -561,7 +671,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1269594485323464816": {
       "rank": "free",
@@ -571,7 +683,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1274762006779658270": {
       "rank": "free",
@@ -581,7 +695,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1275127654739345488": {
       "rank": "free",
@@ -591,7 +707,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1286922340218835056": {
       "rank": "free",
@@ -601,7 +719,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1292309936377823285": {
       "rank": "free",
@@ -611,7 +731,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1292567807732744207": {
       "rank": "free",
@@ -621,7 +743,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1293473606185254929": {
       "rank": "free",
@@ -631,7 +755,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1294694314911207427": {
       "rank": "free",
@@ -641,7 +767,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1296179918232748034": {
       "rank": "free",
@@ -651,7 +779,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1298547316529172491": {
       "rank": "free",
@@ -661,7 +791,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1298730032570699780": {
       "rank": "free",
@@ -671,7 +803,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1299286221628903434": {
       "rank": "free",
@@ -681,7 +815,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1301863920801419404": {
       "rank": "free",
@@ -691,7 +827,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1304555632082550797": {
       "rank": "free",
@@ -701,7 +839,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1306905977844404245": {
       "rank": "free",
@@ -711,7 +851,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1315051925095579761": {
       "rank": "free",
@@ -721,7 +863,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1317445432900849676": {
       "rank": "free",
@@ -731,7 +875,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1323640033462321204": {
       "rank": "free",
@@ -743,7 +889,9 @@
         "595966936307990529"
       ],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1324795717503422536": {
       "rank": "free",
@@ -753,7 +901,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1333038466468155422": {
       "rank": "free",
@@ -763,7 +913,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1335678524182233118": {
       "rank": "free",
@@ -773,7 +925,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1335848967963021393": {
       "rank": "free",
@@ -783,7 +937,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1336708645047500914": {
       "rank": "free",
@@ -793,7 +949,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1345256472891883613": {
       "rank": "free",
@@ -803,7 +961,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1352622247117848597": {
       "rank": "free",
@@ -813,7 +973,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1360200538255397015": {
       "rank": "free",
@@ -823,7 +985,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1363843342672330842": {
       "rank": "free",
@@ -833,7 +997,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1364629843236618417": {
       "rank": "free",
@@ -843,7 +1009,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1365152823200714762": {
       "rank": "free",
@@ -853,7 +1021,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1365335010969780405": {
       "rank": "free",
@@ -863,7 +1033,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1368286023146147881": {
       "rank": "free",
@@ -873,7 +1045,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1368937082353090570": {
       "rank": "free",
@@ -883,7 +1057,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1373613673796337744": {
       "rank": "free",
@@ -893,7 +1069,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1375106243022163998": {
       "rank": "free",
@@ -903,7 +1081,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1380580801724420349": {
       "rank": "free",
@@ -913,7 +1093,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1384190699838373920": {
       "rank": "free",
@@ -923,7 +1105,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1387371433298235403": {
       "rank": "free",
@@ -933,7 +1117,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1388852768139382875": {
       "rank": "free",
@@ -943,7 +1129,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1389710086850744371": {
       "rank": "free",
@@ -953,7 +1141,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1397933643988729957": {
       "rank": "free",
@@ -963,7 +1153,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1400650004095303822": {
       "rank": "free",
@@ -973,7 +1165,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1404157318769410189": {
       "rank": "free",
@@ -983,7 +1177,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1405425541930024991": {
       "rank": "free",
@@ -993,7 +1189,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1411497593749504041": {
       "rank": "free",
@@ -1003,7 +1201,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1415332442616631366": {
       "rank": "free",
@@ -1013,7 +1213,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1415466768318726337": {
       "rank": "free",
@@ -1023,7 +1225,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1417384998067109989": {
       "rank": "free",
@@ -1033,7 +1237,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1423903011264008314": {
       "rank": "free",
@@ -1043,7 +1249,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1428060937713352815": {
       "rank": "free",
@@ -1053,7 +1261,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1435278462079340736": {
       "rank": "free",
@@ -1063,7 +1273,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1439701081327403098": {
       "rank": "free",
@@ -1073,7 +1285,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1440025614336790602": {
       "rank": "free",
@@ -1083,7 +1297,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1444035820087545947": {
       "rank": "free",
@@ -1093,7 +1309,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1445084939497504941": {
       "rank": "free",
@@ -1103,7 +1321,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1445538428740702334": {
       "rank": "free",
@@ -1113,7 +1333,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1446840930161266739": {
       "rank": "free",
@@ -1123,7 +1345,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1450181971744526583": {
       "rank": "free",
@@ -1133,7 +1357,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1450814327861940386": {
       "rank": "free",
@@ -1143,7 +1369,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1460450906360516827": {
       "rank": "free",
@@ -1153,7 +1381,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1464710488007901400": {
       "rank": "free",
@@ -1163,7 +1393,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1465297876736282870": {
       "rank": "free",
@@ -1173,7 +1405,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1468434871952347226": {
       "rank": "free",
@@ -1183,7 +1417,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1477644010255421521": {
       "rank": "free",
@@ -1193,7 +1429,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1478397468155711611": {
       "rank": "free",
@@ -1203,7 +1441,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1479562078925754388": {
       "rank": "free",
@@ -1213,7 +1453,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1481457061882626090": {
       "rank": "free",
@@ -1223,7 +1465,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1483759908460560425": {
       "rank": "free",
@@ -1233,7 +1477,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1484935757918502942": {
       "rank": "free",
@@ -1243,7 +1489,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1486179923021402204": {
       "rank": "free",
@@ -1253,7 +1501,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1489617520297115782": {
       "rank": "free",
@@ -1263,7 +1513,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1496125141745274890": {
       "rank": "free",
@@ -1273,7 +1525,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1499193471192273077": {
       "rank": "free",
@@ -1283,7 +1537,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1502749296829661348": {
       "rank": "free",
@@ -1293,7 +1549,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1505562599603965992": {
       "rank": "free",
@@ -1303,7 +1561,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1506118272745996388": {
       "rank": "free",
@@ -1313,7 +1573,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1508076920057757886": {
       "rank": "free",
@@ -1323,7 +1585,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1509593033539321987": {
       "rank": "free",
@@ -1333,7 +1597,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1510773906946916412": {
       "rank": "free",
@@ -1343,7 +1609,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1511464124041789581": {
       "rank": "free",
@@ -1353,7 +1621,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1513949805695471616": {
       "rank": "free",
@@ -1363,7 +1633,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1515390519231119514": {
       "rank": "free",
@@ -1373,7 +1645,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1516473307355021523": {
       "rank": "free",
@@ -1383,7 +1657,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1520025630547116088": {
       "rank": "free",
@@ -1393,7 +1669,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1523093690107826196": {
       "rank": "free",
@@ -1403,7 +1681,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1523678389704200264": {
       "rank": "free",
@@ -1413,7 +1693,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1525395582812819479": {
       "rank": "free",
@@ -1423,7 +1705,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1525572842819813416": {
       "rank": "free",
@@ -1433,7 +1717,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1525588307105419304": {
       "rank": "free",
@@ -1443,7 +1729,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1526288833774092302": {
       "rank": "free",
@@ -1453,7 +1741,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1527997209436487770": {
       "rank": "free",
@@ -1463,7 +1753,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1529502944922304703": {
       "rank": "free",
@@ -1473,7 +1765,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1530164336847224863": {
       "rank": "free",
@@ -1483,7 +1777,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1530677020290187265": {
       "rank": "free",
@@ -1493,7 +1789,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1534180826751696929": {
       "rank": "free",
@@ -1503,7 +1801,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1535547882914979861": {
       "rank": "free",
@@ -1513,7 +1813,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1535639960432934993": {
       "rank": "free",
@@ -1523,7 +1825,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1535658912651546705": {
       "rank": "free",
@@ -1533,7 +1837,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1536328740013998150": {
       "rank": "free",
@@ -1543,7 +1849,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1537444521430749319": {
       "rank": "free",
@@ -1553,7 +1861,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1538808251943096402": {
       "rank": "free",
@@ -1563,7 +1873,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1541317538548289576": {
       "rank": "free",
@@ -1573,7 +1885,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1541850225717805218": {
       "rank": "free",
@@ -1583,7 +1897,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1543610507393507388": {
       "rank": "free",
@@ -1593,7 +1909,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1544851502718386238": {
       "rank": "free",
@@ -1603,7 +1921,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1544897903259291730": {
       "rank": "free",
@@ -1613,7 +1933,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1545493492133011542": {
       "rank": "free",
@@ -1623,7 +1945,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1546476482623176712": {
       "rank": "free",
@@ -1633,7 +1957,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1546481322057400360": {
       "rank": "free",
@@ -1643,7 +1969,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1548320426890109018": {
       "rank": "free",
@@ -1653,7 +1981,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1549060041779187813": {
       "rank": "free",
@@ -1663,7 +1993,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1550177629485801586": {
       "rank": "free",
@@ -1673,7 +2005,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1552486622615048285": {
       "rank": "free",
@@ -1683,7 +2017,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1552759746803671162": {
       "rank": "free",
@@ -1693,7 +2029,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1554105129370914928": {
       "rank": "free",
@@ -1703,7 +2041,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1554153183171838075": {
       "rank": "free",
@@ -1713,7 +2053,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1554184542271701033": {
       "rank": "free",
@@ -1723,7 +2065,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1554206214311649421": {
       "rank": "free",
@@ -1733,7 +2077,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1556702934476267664": {
       "rank": "free",
@@ -1743,7 +2089,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1557140788058525696": {
       "rank": "free",
@@ -1753,7 +2101,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1557488042980282403": {
       "rank": "free",
@@ -1763,7 +2113,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1562554072052277278": {
       "rank": "free",
@@ -1773,7 +2125,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1564961465041944641": {
       "rank": "free",
@@ -1783,7 +2137,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1565788113979048140": {
       "rank": "free",
@@ -1793,7 +2149,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1566461067838754939": {
       "rank": "free",
@@ -1803,7 +2161,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1566519632444264661": {
       "rank": "free",
@@ -1813,7 +2173,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1567250252023734283": {
       "rank": "free",
@@ -1823,7 +2185,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1567843280648142872": {
       "rank": "free",
@@ -1833,7 +2197,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1568385376064774216": {
       "rank": "free",
@@ -1843,7 +2209,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1568609448296194060": {
       "rank": "free",
@@ -1853,7 +2221,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1571201722184110233": {
       "rank": "free",
@@ -1863,7 +2233,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1573303029724217429": {
       "rank": "free",
@@ -1873,7 +2245,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1574524269378011159": {
       "rank": "free",
@@ -1883,7 +2257,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1575099575541432351": {
       "rank": "free",
@@ -1893,7 +2269,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1576486266294239325": {
       "rank": "free",
@@ -1903,7 +2281,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1576636912301641749": {
       "rank": "free",
@@ -1913,7 +2293,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1576694914098405429": {
       "rank": "free",
@@ -1923,7 +2305,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1578527176922501356": {
       "rank": "free",
@@ -1933,7 +2317,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1578605005873750088": {
       "rank": "free",
@@ -1943,7 +2329,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "321805464524292096": {
       "rank": "free",
@@ -1953,7 +2341,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "414139047309475851": {
       "rank": "free",
@@ -1963,7 +2353,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "426101109124366366": {
       "rank": "free",
@@ -1973,7 +2365,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "448113376501956618": {
       "rank": "free",
@@ -1983,7 +2377,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "453989567557664783": {
       "rank": "free",
@@ -1993,7 +2389,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "495542434403450880": {
       "rank": "free",
@@ -2003,7 +2401,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "523556145932009492": {
       "rank": "free",
@@ -2013,7 +2413,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "544094265840500757": {
       "rank": "free",
@@ -2023,7 +2425,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "566898284120244234": {
       "rank": "free",
@@ -2033,7 +2437,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "576824461769179146": {
       "rank": "free",
@@ -2043,7 +2449,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "577220831415894027": {
       "rank": "free",
@@ -2053,7 +2461,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "645253652617101312": {
       "rank": "free",
@@ -2063,7 +2473,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "665255720920547368": {
       "rank": "free",
@@ -2073,7 +2485,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "679828070043222023": {
       "rank": "free",
@@ -2083,7 +2497,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "707229512039006208": {
       "rank": "free",
@@ -2093,7 +2509,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "707716797822140456": {
       "rank": "free",
@@ -2103,7 +2521,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "710246123360747522": {
       "rank": "free",
@@ -2113,7 +2533,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "711860515948986401": {
       "rank": "free",
@@ -2123,7 +2545,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "715199001791561811": {
       "rank": "free",
@@ -2133,7 +2557,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "738082865715347566": {
       "rank": "free",
@@ -2143,7 +2569,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "748845612908150846": {
       "rank": "free",
@@ -2153,7 +2581,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "751401968383164427": {
       "rank": "free",
@@ -2163,7 +2593,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "763469260554108940": {
       "rank": "free",
@@ -2173,7 +2605,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "767763590987120690": {
       "rank": "free",
@@ -2183,7 +2617,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "778919330444083202": {
       "rank": "free",
@@ -2193,7 +2629,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "793800253261611018": {
       "rank": "free",
@@ -2203,7 +2641,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "802511507756941364": {
       "rank": "free",
@@ -2213,7 +2653,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "802828444517400576": {
       "rank": "free",
@@ -2223,7 +2665,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "806456071546863627": {
       "rank": "free",
@@ -2233,7 +2677,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "807392661317091399": {
       "rank": "free",
@@ -2243,7 +2689,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "808431386137722900": {
       "rank": "free",
@@ -2253,7 +2701,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "812694063047508019": {
       "rank": "free",
@@ -2263,7 +2713,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "815227502322515988": {
       "rank": "free",
@@ -2273,7 +2725,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "825220741376376893": {
       "rank": "free",
@@ -2283,7 +2737,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "836920150385098792": {
       "rank": "free",
@@ -2293,7 +2749,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "839185234612060170": {
       "rank": "free",
@@ -2303,7 +2761,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "839415942319570946": {
       "rank": "free",
@@ -2313,7 +2773,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "840346706004410410": {
       "rank": "free",
@@ -2323,7 +2785,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "847457790061969508": {
       "rank": "free",
@@ -2333,7 +2797,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "872941724639572019": {
       "rank": "free",
@@ -2343,7 +2809,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "875001725583495208": {
       "rank": "free",
@@ -2353,7 +2821,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "882878796313788467": {
       "rank": "free",
@@ -2363,7 +2833,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "883394172705452033": {
       "rank": "free",
@@ -2373,7 +2845,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "885940348776484905": {
       "rank": "free",
@@ -2383,7 +2857,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "900827237857783869": {
       "rank": "free",
@@ -2393,7 +2869,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "910567708528103444": {
       "rank": "free",
@@ -2403,7 +2881,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "919569204661858384": {
       "rank": "free",
@@ -2413,7 +2893,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "924585177840238602": {
       "rank": "free",
@@ -2423,7 +2905,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "926548687675592765": {
       "rank": "free",
@@ -2433,7 +2917,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "942453753234206761": {
       "rank": "free",
@@ -2443,7 +2929,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "943594443708186735": {
       "rank": "free",
@@ -2453,7 +2941,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "950838095358590976": {
       "rank": "free",
@@ -2463,7 +2953,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "951106535323471883": {
       "rank": "free",
@@ -2473,7 +2965,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "951143803732000778": {
       "rank": "free",
@@ -2483,7 +2977,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "952455992875024436": {
       "rank": "free",
@@ -2493,7 +2989,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "962352910946152478": {
       "rank": "free",
@@ -2503,7 +3001,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "964744146545967145": {
       "rank": "free",
@@ -2513,7 +3013,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "976049076208554034": {
       "rank": "free",
@@ -2523,7 +3025,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "984741632853307422": {
       "rank": "free",
@@ -2533,7 +3037,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "988037674508091483": {
       "rank": "free",
@@ -2543,7 +3049,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "989123078367899668": {
       "rank": "free",
@@ -2553,7 +3061,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "991217337577521222": {
       "rank": "free",
@@ -2563,7 +3073,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "995056042180350012": {
       "rank": "free",
@@ -2573,7 +3085,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1567535873879187466": {
       "rank": "free",
@@ -2583,7 +3097,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1579647175263133811": {
       "rank": "free",
@@ -2593,7 +3109,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1577377495643193557": {
       "rank": "free",
@@ -2603,7 +3121,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1323660012404346931": {
       "rank": "free",
@@ -2613,7 +3133,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1114681293398089799": {
       "rank": "free",
@@ -2623,7 +3145,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1418313078176612372": {
       "rank": "free",
@@ -2633,7 +3157,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "602814988163481620": {
       "rank": "free",
@@ -2643,7 +3169,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "5959669363075990529": {
       "rank": "free",
@@ -2653,7 +3181,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "711943530125328474": {
       "rank": "free",
@@ -2663,7 +3193,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "872691336275427338": {
       "rank": "free",
@@ -2673,7 +3205,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1469800504971231433": {
       "rank": "free",
@@ -2683,7 +3217,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "702820558248869949": {
       "rank": "free",
@@ -2693,7 +3229,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1069342907582124133": {
       "rank": "free",
@@ -2703,7 +3241,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "999061888652562502": {
       "rank": "free",
@@ -2713,7 +3253,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1440380669317611591": {
       "rank": "free",
@@ -2723,7 +3265,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "682216913237049352": {
       "rank": "free",
@@ -2733,7 +3277,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1087859720255184956": {
       "rank": "free",
@@ -2743,7 +3289,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "817727191005659137": {
       "rank": "free",
@@ -2753,7 +3301,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1316519157965258813": {
       "rank": "free",
@@ -2763,7 +3313,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "295344209492443137": {
       "rank": "free",
@@ -2773,7 +3325,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1124729313468624936": {
       "rank": "free",
@@ -2783,7 +3337,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1460219752520880181": {
       "rank": "free",
@@ -2793,7 +3349,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "528972264574812160": {
       "rank": "free",
@@ -2803,7 +3361,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1037495456273547414": {
       "rank": "free",
@@ -2813,7 +3373,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1420663031766974537": {
       "rank": "free",
@@ -2823,7 +3385,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1402519130539561032": {
       "rank": "free",
@@ -2833,7 +3397,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1283056124400238675": {
       "rank": "free",
@@ -2843,7 +3409,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "482664771531964426": {
       "rank": "free",
@@ -2853,7 +3421,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "245969587626049537": {
       "rank": "free",
@@ -2863,7 +3433,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "564731290234912780": {
       "rank": "free",
@@ -2873,7 +3445,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "884038194780323890": {
       "rank": "free",
@@ -2883,7 +3457,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1167856870258638919": {
       "rank": "free",
@@ -2893,7 +3469,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1536833672312000532": {
       "rank": "free",
@@ -2903,7 +3481,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1386615307879317587": {
       "rank": "free",
@@ -2913,7 +3493,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "837692190796152932": {
       "rank": "free",
@@ -2923,7 +3505,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1251311070828691489": {
       "rank": "free",
@@ -2933,7 +3517,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1188863847969329174": {
       "rank": "free",
@@ -2943,7 +3529,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "564441516005654548": {
       "rank": "free",
@@ -2953,7 +3541,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1233465321214574604": {
       "rank": "free",
@@ -2963,7 +3553,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "694581172327415908": {
       "rank": "free",
@@ -2973,7 +3565,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1300530856611414016": {
       "rank": "free",
@@ -2983,7 +3577,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1571589837977428314": {
       "rank": "free",
@@ -2993,7 +3589,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1376122642603442259": {
       "rank": "free",
@@ -3003,7 +3601,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1385315795684556863": {
       "rank": "free",
@@ -3013,7 +3613,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1570456553843327008": {
       "rank": "free",
@@ -3023,7 +3625,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1523222277955522708": {
       "rank": "free",
@@ -3033,7 +3637,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "830096345338740737": {
       "rank": "free",
@@ -3043,7 +3649,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1121859070488498196": {
       "rank": "free",
@@ -3053,7 +3661,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "756481777702535260": {
       "rank": "free",
@@ -3063,7 +3673,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1216712111762440314": {
       "rank": "free",
@@ -3073,7 +3685,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "732907957830025256": {
       "rank": "free",
@@ -3083,7 +3697,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "981510727993008139": {
       "rank": "free",
@@ -3093,7 +3709,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1038714429325447218": {
       "rank": "free",
@@ -3103,7 +3721,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1218811241296953438": {
       "rank": "free",
@@ -3113,7 +3733,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1423199711422185472": {
       "rank": "free",
@@ -3123,7 +3745,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1571322112591794230": {
       "rank": "free",
@@ -3133,7 +3757,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "566547114981720065": {
       "rank": "free",
@@ -3143,7 +3769,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1124536231372525708": {
       "rank": "free",
@@ -3153,7 +3781,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "925824176370110525": {
       "rank": "free",
@@ -3163,7 +3793,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1432714361818058815": {
       "rank": "free",
@@ -3173,7 +3805,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1513140446988079265": {
       "rank": "free",
@@ -3183,7 +3817,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1129147167341297804": {
       "rank": "free",
@@ -3193,7 +3829,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1344689515255562280": {
       "rank": "free",
@@ -3203,7 +3841,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1502279389986029618": {
       "rank": "free",
@@ -3213,7 +3853,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1481932342842097726": {
       "rank": "free",
@@ -3223,7 +3865,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1380022765717028978": {
       "rank": "free",
@@ -3233,7 +3877,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "373136787926941696": {
       "rank": "free",
@@ -3243,7 +3889,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1289886702709772370": {
       "rank": "free",
@@ -3253,7 +3901,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "762197964726599720": {
       "rank": "free",
@@ -3263,7 +3913,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1403748806616416360": {
       "rank": "free",
@@ -3273,7 +3925,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "769189080549818447": {
       "rank": "free",
@@ -3283,7 +3937,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1110233794608386048": {
       "rank": "free",
@@ -3293,7 +3949,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "296956029361455105": {
       "rank": "free",
@@ -3303,7 +3961,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1342199104314409065": {
       "rank": "free",
@@ -3313,7 +3973,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "747018728658698321": {
       "rank": "free",
@@ -3323,7 +3985,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1553740204182081572": {
       "rank": "free",
@@ -3333,7 +3997,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1430164324994781215": {
       "rank": "free",
@@ -3343,7 +4009,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1514809526472151073": {
       "rank": "free",
@@ -3353,7 +4021,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1380556554914500708": {
       "rank": "free",
@@ -3363,7 +4033,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "971769018669207572": {
       "rank": "free",
@@ -3373,7 +4045,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "684126802083577875": {
       "rank": "free",
@@ -3383,7 +4057,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1254720065119715338": {
       "rank": "free",
@@ -3393,7 +4069,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     },
     "1402971399697596446": {
       "rank": "free",
@@ -3403,7 +4081,9 @@
       "lastServerAt": 0,
       "friends": [],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [],
+      "chatban": false,
+      "chatbantime": ""
     }
   }
 }
