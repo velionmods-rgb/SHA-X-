@@ -3250,6 +3250,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-08T19:37:18+00:00"
+    },
+    {
+      "key": "DG77-W6WP-FNM8-UJBP",
+      "discord": "931809082594177025",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-08T19:41:58+00:00"
     }
   ]
 }
