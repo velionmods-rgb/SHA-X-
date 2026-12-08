@@ -1,5 +1,5 @@
 {
-  "updated": 1796740546,
+  "updated": 1796740559,
   "users": {
     "595966936307990529": {
       "rank": "admin",
@@ -11,7 +11,9 @@
         "1323640033462321204"
       ],
       "incomingRequests": [],
-      "outgoingRequests": []
+      "outgoingRequests": [
+        "1570456553843327008"
+      ]
     },
     "1110137253180751892": {
       "rank": "creator",
@@ -3022,7 +3024,9 @@
       "lastServer": "",
       "lastServerAt": 0,
       "friends": [],
-      "incomingRequests": [],
+      "incomingRequests": [
+        "595966936307990529"
+      ],
       "outgoingRequests": []
     },
     "1523222277955522708": {
