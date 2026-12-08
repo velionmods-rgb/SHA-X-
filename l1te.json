@@ -3133,6 +3133,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-08T08:52:48+00:00"
+    },
+    {
+      "key": "WNQD-R2N8-F38E-HF6V",
+      "discord": "1114681293398089799",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-08T12:39:03+00:00"
     }
   ]
 }
