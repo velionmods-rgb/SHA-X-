@@ -3081,6 +3081,19 @@
       "paid": false,
       "subscription": false,
       "layoutkeys": ""
+    },
+    {
+      "key": "98XD-VVFY-ZEEV-5Y5Q",
+      "discord": "1567535873879187466",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-08T00:10:26+00:00"
     }
   ]
 }
