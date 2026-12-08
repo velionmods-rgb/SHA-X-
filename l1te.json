@@ -3081,19 +3081,6 @@
       "paid": false,
       "subscription": false,
       "layoutkeys": ""
-    },
-    {
-      "key": "NMMB-EXLQ-XYTM-VAHC",
-      "discord": "1567535873879187466",
-      "active": true,
-      "hwid": "",
-      "ipadresse": "",
-      "expires": "never",
-      "rank": "free",
-      "paid": false,
-      "subscription": false,
-      "layoutkeys": "",
-      "created": "2026-12-08T00:01:27+00:00"
     }
   ]
 }
