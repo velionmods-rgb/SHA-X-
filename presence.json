@@ -1,12 +1,12 @@
 {
-  "updated": 1796774945,
+  "updated": 1796775019,
   "users": {
     "595966936307990529": {
       "rank": "admin",
       "server": "Unknown",
-      "lastSeen": 1796774942,
+      "lastSeen": 1796775017,
       "lastServer": "Unknown",
-      "lastServerAt": 1796774942,
+      "lastServerAt": 1796775017,
       "friends": [
         "1323640033462321204"
       ],
@@ -17,7 +17,7 @@
       "chatban": false,
       "chatbantime": "",
       "profileBanner": "banner_flag_tr",
-      "profileTag": "tag_flag_tr"
+      "profileTag": "tag_admin_02"
     },
     "1110137253180751892": {
       "rank": "creator",
