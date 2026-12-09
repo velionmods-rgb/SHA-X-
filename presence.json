@@ -1,12 +1,12 @@
 {
-  "updated": 1796838118,
+  "updated": 1796838225,
   "users": {
     "595966936307990529": {
       "rank": "admin",
-      "server": "",
-      "lastSeen": 1796838115,
+      "server": "Unknown",
+      "lastSeen": 1796838222,
       "lastServer": "Unknown",
-      "lastServerAt": 1796838060,
+      "lastServerAt": 1796838222,
       "friends": [
         "1323640033462321204"
       ],
@@ -29,7 +29,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1110137253180751892": {
       "rank": "creator",
@@ -55,7 +57,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1398961920488509482": {
       "rank": "creator",
@@ -81,7 +85,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1021344132167385118": {
       "rank": "free",
@@ -107,7 +113,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1022514410402631820": {
       "rank": "free",
@@ -133,7 +141,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1024013831690792960": {
       "rank": "free",
@@ -159,7 +169,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1044003462746230866": {
       "rank": "free",
@@ -185,7 +197,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1046484556523524229": {
       "rank": "free",
@@ -211,7 +225,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1052130630860820480": {
       "rank": "free",
@@ -237,7 +253,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1052320419715219486": {
       "rank": "customer",
@@ -263,7 +281,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1071360363129479208": {
       "rank": "free",
@@ -289,7 +309,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1073261282666496111": {
       "rank": "free",
@@ -315,7 +337,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1077685959665143968": {
       "rank": "free",
@@ -341,7 +365,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1079081164842745866": {
       "rank": "customer",
@@ -367,7 +393,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1092035020509696020": {
       "rank": "free",
@@ -393,7 +421,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1093949709900591105": {
       "rank": "free",
@@ -419,7 +449,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1102567818819547207": {
       "rank": "free",
@@ -445,7 +477,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1114490286937210930": {
       "rank": "customer",
@@ -471,7 +505,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1118047935679176774": {
       "rank": "free",
@@ -497,7 +533,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1125800752737173606": {
       "rank": "free",
@@ -523,7 +561,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1128415686876725330": {
       "rank": "free",
@@ -549,7 +589,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1129387492051800176": {
       "rank": "free",
@@ -575,7 +617,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1134601058354733076": {
       "rank": "free",
@@ -601,7 +645,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1140595893599490060": {
       "rank": "free",
@@ -627,7 +673,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1157678146204733510": {
       "rank": "free",
@@ -653,7 +701,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1158275123133034499": {
       "rank": "free",
@@ -679,7 +729,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1161166359644876860": {
       "rank": "free",
@@ -705,7 +757,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1162067900350341200": {
       "rank": "free",
@@ -731,7 +785,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1162390905626579034": {
       "rank": "free",
@@ -757,7 +813,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1165728587001888909": {
       "rank": "free",
@@ -783,7 +841,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1170297309964292180": {
       "rank": "free",
@@ -809,7 +869,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1173766958341169253": {
       "rank": "free",
@@ -835,7 +897,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1174654542663663658": {
       "rank": "free",
@@ -861,7 +925,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1183855451113263195": {
       "rank": "free",
@@ -887,7 +953,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1188192458790674526": {
       "rank": "free",
@@ -913,7 +981,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1188589689725268109": {
       "rank": "free",
@@ -939,7 +1009,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1193660343671591024": {
       "rank": "free",
@@ -965,7 +1037,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1195417859669622794": {
       "rank": "customer",
@@ -991,7 +1065,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1203280559418122345": {
       "rank": "customer",
@@ -1017,7 +1093,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1204042853916086312": {
       "rank": "free",
@@ -1043,7 +1121,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1212017471465193473": {
       "rank": "customer",
@@ -1069,7 +1149,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1212415439414628403": {
       "rank": "creator",
@@ -1095,7 +1177,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1218212550811058206": {
       "rank": "free",
@@ -1121,7 +1205,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1218570088370802794": {
       "rank": "free",
@@ -1147,7 +1233,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1219431642452594729": {
       "rank": "free",
@@ -1173,7 +1261,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1228666901710770236": {
       "rank": "customer",
@@ -1199,7 +1289,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1229835428732076142": {
       "rank": "free",
@@ -1225,7 +1317,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1231597988808360006": {
       "rank": "free",
@@ -1251,7 +1345,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1237437802858156065": {
       "rank": "free",
@@ -1277,7 +1373,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1238345349710745613": {
       "rank": "free",
@@ -1303,7 +1401,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1246449073205149731": {
       "rank": "free",
@@ -1329,7 +1429,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1252609023732224020": {
       "rank": "free",
@@ -1355,7 +1457,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1255888754690883669": {
       "rank": "free",
@@ -1381,7 +1485,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1259788075601756276": {
       "rank": "team",
@@ -1407,7 +1513,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1261435604688703538": {
       "rank": "team",
@@ -1433,7 +1541,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1268874450535846051": {
       "rank": "free",
@@ -1459,7 +1569,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1269594485323464816": {
       "rank": "free",
@@ -1485,7 +1597,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1274762006779658270": {
       "rank": "free",
@@ -1511,7 +1625,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1275127654739345488": {
       "rank": "customer",
@@ -1537,7 +1653,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1286922340218835056": {
       "rank": "free",
@@ -1563,7 +1681,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1292309936377823285": {
       "rank": "free",
@@ -1589,7 +1709,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1292567807732744207": {
       "rank": "free",
@@ -1615,7 +1737,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1293473606185254929": {
       "rank": "free",
@@ -1641,7 +1765,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1294694314911207427": {
       "rank": "free",
@@ -1667,7 +1793,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1296179918232748034": {
       "rank": "free",
@@ -1693,7 +1821,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1298547316529172491": {
       "rank": "team",
@@ -1719,7 +1849,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1298730032570699780": {
       "rank": "free",
@@ -1745,7 +1877,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1299286221628903434": {
       "rank": "free",
@@ -1771,7 +1905,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1301863920801419404": {
       "rank": "free",
@@ -1797,7 +1933,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1304555632082550797": {
       "rank": "free",
@@ -1823,7 +1961,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1306905977844404245": {
       "rank": "free",
@@ -1849,7 +1989,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1315051925095579761": {
       "rank": "free",
@@ -1875,7 +2017,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1317445432900849676": {
       "rank": "free",
@@ -1901,7 +2045,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1323640033462321204": {
       "rank": "free",
@@ -1929,7 +2075,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1324795717503422536": {
       "rank": "free",
@@ -1955,7 +2103,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1333038466468155422": {
       "rank": "free",
@@ -1981,7 +2131,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1335678524182233118": {
       "rank": "free",
@@ -2007,7 +2159,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1335848967963021393": {
       "rank": "free",
@@ -2033,7 +2187,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1336708645047500914": {
       "rank": "free",
@@ -2059,7 +2215,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1345256472891883613": {
       "rank": "free",
@@ -2085,7 +2243,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1352622247117848597": {
       "rank": "free",
@@ -2111,7 +2271,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1360200538255397015": {
       "rank": "customer",
@@ -2137,7 +2299,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1363843342672330842": {
       "rank": "free",
@@ -2163,7 +2327,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1364629843236618417": {
       "rank": "free",
@@ -2189,7 +2355,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1365152823200714762": {
       "rank": "free",
@@ -2215,7 +2383,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1365335010969780405": {
       "rank": "free",
@@ -2241,7 +2411,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1368286023146147881": {
       "rank": "customer",
@@ -2267,7 +2439,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1368937082353090570": {
       "rank": "free",
@@ -2293,7 +2467,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1373613673796337744": {
       "rank": "free",
@@ -2319,7 +2495,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1375106243022163998": {
       "rank": "free",
@@ -2345,7 +2523,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1380580801724420349": {
       "rank": "free",
@@ -2371,7 +2551,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1384190699838373920": {
       "rank": "customer",
@@ -2397,7 +2579,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1387371433298235403": {
       "rank": "free",
@@ -2423,7 +2607,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1388852768139382875": {
       "rank": "free",
@@ -2449,7 +2635,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1389710086850744371": {
       "rank": "free",
@@ -2475,7 +2663,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1397933643988729957": {
       "rank": "free",
@@ -2501,7 +2691,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1400650004095303822": {
       "rank": "customer",
@@ -2527,7 +2719,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1404157318769410189": {
       "rank": "free",
@@ -2553,7 +2747,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1405425541930024991": {
       "rank": "free",
@@ -2579,7 +2775,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1411497593749504041": {
       "rank": "free",
@@ -2605,7 +2803,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1415332442616631366": {
       "rank": "free",
@@ -2631,7 +2831,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1415466768318726337": {
       "rank": "free",
@@ -2657,7 +2859,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1417384998067109989": {
       "rank": "free",
@@ -2683,7 +2887,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1423903011264008314": {
       "rank": "free",
@@ -2709,7 +2915,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1428060937713352815": {
       "rank": "free",
@@ -2735,7 +2943,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1435278462079340736": {
       "rank": "free",
@@ -2761,7 +2971,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1439701081327403098": {
       "rank": "free",
@@ -2787,7 +2999,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1440025614336790602": {
       "rank": "free",
@@ -2813,7 +3027,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1444035820087545947": {
       "rank": "free",
@@ -2839,7 +3055,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1445084939497504941": {
       "rank": "free",
@@ -2865,7 +3083,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1445538428740702334": {
       "rank": "free",
@@ -2891,7 +3111,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1446840930161266739": {
       "rank": "free",
@@ -2917,7 +3139,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1450181971744526583": {
       "rank": "free",
@@ -2943,7 +3167,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1450814327861940386": {
       "rank": "free",
@@ -2969,7 +3195,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1460450906360516827": {
       "rank": "free",
@@ -2995,7 +3223,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1464710488007901400": {
       "rank": "free",
@@ -3021,7 +3251,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1465297876736282870": {
       "rank": "free",
@@ -3047,7 +3279,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1468434871952347226": {
       "rank": "free",
@@ -3073,7 +3307,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1477644010255421521": {
       "rank": "free",
@@ -3099,7 +3335,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1478397468155711611": {
       "rank": "free",
@@ -3125,7 +3363,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1479562078925754388": {
       "rank": "customer",
@@ -3151,7 +3391,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1481457061882626090": {
       "rank": "free",
@@ -3177,7 +3419,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1483759908460560425": {
       "rank": "customer",
@@ -3203,7 +3447,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1484935757918502942": {
       "rank": "free",
@@ -3229,7 +3475,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1486179923021402204": {
       "rank": "free",
@@ -3255,7 +3503,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1489617520297115782": {
       "rank": "free",
@@ -3281,7 +3531,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1496125141745274890": {
       "rank": "free",
@@ -3307,7 +3559,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1499193471192273077": {
       "rank": "free",
@@ -3333,7 +3587,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1502749296829661348": {
       "rank": "free",
@@ -3359,7 +3615,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1505562599603965992": {
       "rank": "premium",
@@ -3385,7 +3643,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1506118272745996388": {
       "rank": "free",
@@ -3411,7 +3671,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1508076920057757886": {
       "rank": "free",
@@ -3437,7 +3699,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1509593033539321987": {
       "rank": "free",
@@ -3463,7 +3727,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1510773906946916412": {
       "rank": "free",
@@ -3489,7 +3755,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1511464124041789581": {
       "rank": "free",
@@ -3515,7 +3783,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1513949805695471616": {
       "rank": "free",
@@ -3541,7 +3811,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1515390519231119514": {
       "rank": "customer",
@@ -3567,7 +3839,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1516473307355021523": {
       "rank": "free",
@@ -3593,7 +3867,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1520025630547116088": {
       "rank": "free",
@@ -3619,7 +3895,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1523093690107826196": {
       "rank": "free",
@@ -3645,7 +3923,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1523678389704200264": {
       "rank": "free",
@@ -3671,7 +3951,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1525395582812819479": {
       "rank": "free",
@@ -3697,7 +3979,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1525572842819813416": {
       "rank": "free",
@@ -3723,7 +4007,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1525588307105419304": {
       "rank": "free",
@@ -3749,7 +4035,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1526288833774092302": {
       "rank": "free",
@@ -3775,7 +4063,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1527997209436487770": {
       "rank": "free",
@@ -3801,7 +4091,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1529502944922304703": {
       "rank": "free",
@@ -3827,7 +4119,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1530164336847224863": {
       "rank": "team",
@@ -3853,7 +4147,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1530677020290187265": {
       "rank": "free",
@@ -3879,7 +4175,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1534180826751696929": {
       "rank": "free",
@@ -3905,7 +4203,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1535547882914979861": {
       "rank": "free",
@@ -3931,7 +4231,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1535639960432934993": {
       "rank": "free",
@@ -3957,7 +4259,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1535658912651546705": {
       "rank": "creator",
@@ -3983,7 +4287,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1536328740013998150": {
       "rank": "free",
@@ -4009,7 +4315,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1537444521430749319": {
       "rank": "free",
@@ -4035,7 +4343,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1538808251943096402": {
       "rank": "free",
@@ -4061,7 +4371,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1541317538548289576": {
       "rank": "free",
@@ -4087,7 +4399,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1541850225717805218": {
       "rank": "free",
@@ -4113,7 +4427,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1543610507393507388": {
       "rank": "free",
@@ -4139,7 +4455,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1544851502718386238": {
       "rank": "free",
@@ -4165,7 +4483,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1544897903259291730": {
       "rank": "free",
@@ -4191,7 +4511,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1545493492133011542": {
       "rank": "free",
@@ -4217,7 +4539,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1546476482623176712": {
       "rank": "free",
@@ -4243,7 +4567,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1546481322057400360": {
       "rank": "free",
@@ -4269,7 +4595,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1548320426890109018": {
       "rank": "free",
@@ -4295,7 +4623,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1549060041779187813": {
       "rank": "free",
@@ -4321,7 +4651,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1550177629485801586": {
       "rank": "team",
@@ -4347,7 +4679,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1552486622615048285": {
       "rank": "free",
@@ -4373,7 +4707,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1552759746803671162": {
       "rank": "free",
@@ -4399,7 +4735,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1554105129370914928": {
       "rank": "free",
@@ -4425,7 +4763,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1554153183171838075": {
       "rank": "free",
@@ -4451,7 +4791,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1554184542271701033": {
       "rank": "free",
@@ -4477,7 +4819,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1554206214311649421": {
       "rank": "free",
@@ -4503,7 +4847,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1556702934476267664": {
       "rank": "creator",
@@ -4529,7 +4875,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1557140788058525696": {
       "rank": "free",
@@ -4555,7 +4903,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1557488042980282403": {
       "rank": "customer",
@@ -4581,7 +4931,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1562554072052277278": {
       "rank": "creator",
@@ -4607,7 +4959,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1564961465041944641": {
       "rank": "free",
@@ -4633,7 +4987,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1565788113979048140": {
       "rank": "free",
@@ -4659,7 +5015,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1566461067838754939": {
       "rank": "free",
@@ -4685,7 +5043,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1566519632444264661": {
       "rank": "free",
@@ -4711,7 +5071,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1567250252023734283": {
       "rank": "free",
@@ -4737,7 +5099,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1567843280648142872": {
       "rank": "free",
@@ -4763,7 +5127,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1568385376064774216": {
       "rank": "free",
@@ -4789,7 +5155,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1568609448296194060": {
       "rank": "free",
@@ -4815,7 +5183,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1571201722184110233": {
       "rank": "free",
@@ -4841,7 +5211,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1573303029724217429": {
       "rank": "free",
@@ -4867,7 +5239,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1574524269378011159": {
       "rank": "free",
@@ -4893,7 +5267,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1575099575541432351": {
       "rank": "free",
@@ -4919,7 +5295,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1576486266294239325": {
       "rank": "free",
@@ -4945,7 +5323,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1576636912301641749": {
       "rank": "free",
@@ -4971,7 +5351,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1576694914098405429": {
       "rank": "free",
@@ -4997,7 +5379,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1578527176922501356": {
       "rank": "free",
@@ -5023,7 +5407,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1578605005873750088": {
       "rank": "free",
@@ -5049,7 +5435,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "321805464524292096": {
       "rank": "free",
@@ -5075,7 +5463,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "414139047309475851": {
       "rank": "free",
@@ -5101,7 +5491,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "426101109124366366": {
       "rank": "free",
@@ -5127,7 +5519,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "448113376501956618": {
       "rank": "customer",
@@ -5153,7 +5547,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "453989567557664783": {
       "rank": "free",
@@ -5179,7 +5575,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "495542434403450880": {
       "rank": "team",
@@ -5205,7 +5603,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "523556145932009492": {
       "rank": "customer",
@@ -5231,7 +5631,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "544094265840500757": {
       "rank": "free",
@@ -5257,7 +5659,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "566898284120244234": {
       "rank": "free",
@@ -5283,7 +5687,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "576824461769179146": {
       "rank": "free",
@@ -5309,7 +5715,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "577220831415894027": {
       "rank": "free",
@@ -5335,7 +5743,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "645253652617101312": {
       "rank": "free",
@@ -5361,7 +5771,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "665255720920547368": {
       "rank": "free",
@@ -5387,7 +5799,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "679828070043222023": {
       "rank": "free",
@@ -5413,7 +5827,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "707229512039006208": {
       "rank": "free",
@@ -5439,7 +5855,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "707716797822140456": {
       "rank": "free",
@@ -5465,7 +5883,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "710246123360747522": {
       "rank": "free",
@@ -5491,7 +5911,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "711860515948986401": {
       "rank": "customer",
@@ -5517,7 +5939,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "715199001791561811": {
       "rank": "free",
@@ -5543,7 +5967,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "738082865715347566": {
       "rank": "customer",
@@ -5569,7 +5995,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "748845612908150846": {
       "rank": "free",
@@ -5595,7 +6023,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "751401968383164427": {
       "rank": "free",
@@ -5621,7 +6051,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "763469260554108940": {
       "rank": "free",
@@ -5647,7 +6079,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "767763590987120690": {
       "rank": "free",
@@ -5673,7 +6107,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "778919330444083202": {
       "rank": "free",
@@ -5699,7 +6135,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "793800253261611018": {
       "rank": "free",
@@ -5725,7 +6163,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "802511507756941364": {
       "rank": "free",
@@ -5751,7 +6191,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "802828444517400576": {
       "rank": "free",
@@ -5777,7 +6219,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "806456071546863627": {
       "rank": "customer",
@@ -5803,7 +6247,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "807392661317091399": {
       "rank": "free",
@@ -5829,7 +6275,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "808431386137722900": {
       "rank": "free",
@@ -5855,7 +6303,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "812694063047508019": {
       "rank": "free",
@@ -5881,7 +6331,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "815227502322515988": {
       "rank": "free",
@@ -5907,7 +6359,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "825220741376376893": {
       "rank": "free",
@@ -5933,7 +6387,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "836920150385098792": {
       "rank": "free",
@@ -5959,7 +6415,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "839185234612060170": {
       "rank": "free",
@@ -5985,7 +6443,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "839415942319570946": {
       "rank": "free",
@@ -6011,7 +6471,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "840346706004410410": {
       "rank": "team",
@@ -6037,7 +6499,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "847457790061969508": {
       "rank": "free",
@@ -6063,7 +6527,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "872941724639572019": {
       "rank": "free",
@@ -6089,7 +6555,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "875001725583495208": {
       "rank": "free",
@@ -6115,7 +6583,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "882878796313788467": {
       "rank": "free",
@@ -6141,7 +6611,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "883394172705452033": {
       "rank": "free",
@@ -6167,7 +6639,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "885940348776484905": {
       "rank": "free",
@@ -6193,7 +6667,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "900827237857783869": {
       "rank": "free",
@@ -6219,7 +6695,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "910567708528103444": {
       "rank": "free",
@@ -6245,7 +6723,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "919569204661858384": {
       "rank": "free",
@@ -6271,7 +6751,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "924585177840238602": {
       "rank": "free",
@@ -6297,7 +6779,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "926548687675592765": {
       "rank": "free",
@@ -6323,7 +6807,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "942453753234206761": {
       "rank": "free",
@@ -6349,7 +6835,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "943594443708186735": {
       "rank": "free",
@@ -6375,7 +6863,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "950838095358590976": {
       "rank": "free",
@@ -6401,7 +6891,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "951106535323471883": {
       "rank": "free",
@@ -6427,7 +6919,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "951143803732000778": {
       "rank": "free",
@@ -6453,7 +6947,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "952455992875024436": {
       "rank": "free",
@@ -6479,7 +6975,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "962352910946152478": {
       "rank": "free",
@@ -6505,7 +7003,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "964744146545967145": {
       "rank": "free",
@@ -6531,7 +7031,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "976049076208554034": {
       "rank": "customer",
@@ -6557,7 +7059,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "984741632853307422": {
       "rank": "customer",
@@ -6583,7 +7087,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "988037674508091483": {
       "rank": "free",
@@ -6609,7 +7115,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "989123078367899668": {
       "rank": "free",
@@ -6635,7 +7143,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "995056042180350012": {
       "rank": "free",
@@ -6661,7 +7171,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1567535873879187466": {
       "rank": "free",
@@ -6687,7 +7199,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1579647175263133811": {
       "rank": "free",
@@ -6713,7 +7227,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1577377495643193557": {
       "rank": "free",
@@ -6737,7 +7253,9 @@
       "flagAnimationEnabled": true,
       "flagAnimationStyle": "wave",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1323660012404346931": {
       "rank": "free",
@@ -6763,7 +7281,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1114681293398089799": {
       "rank": "free",
@@ -6789,7 +7309,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1418313078176612372": {
       "rank": "free",
@@ -6815,7 +7337,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "602814988163481620": {
       "rank": "free",
@@ -6841,7 +7365,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "5959669363075990529": {
       "rank": "free",
@@ -6867,7 +7393,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "711943530125328474": {
       "rank": "free",
@@ -6893,7 +7421,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "872691336275427338": {
       "rank": "free",
@@ -6919,7 +7449,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1469800504971231433": {
       "rank": "free",
@@ -6945,7 +7477,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "702820558248869949": {
       "rank": "free",
@@ -6971,7 +7505,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1069342907582124133": {
       "rank": "free",
@@ -6997,7 +7533,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "999061888652562502": {
       "rank": "free",
@@ -7023,7 +7561,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1440380669317611591": {
       "rank": "free",
@@ -7049,7 +7589,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "682216913237049352": {
       "rank": "free",
@@ -7075,7 +7617,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1087859720255184956": {
       "rank": "free",
@@ -7101,7 +7645,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "817727191005659137": {
       "rank": "free",
@@ -7127,7 +7673,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1316519157965258813": {
       "rank": "free",
@@ -7153,7 +7701,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "295344209492443137": {
       "rank": "free",
@@ -7179,7 +7729,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1124729313468624936": {
       "rank": "free",
@@ -7205,7 +7757,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1460219752520880181": {
       "rank": "free",
@@ -7231,7 +7785,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "528972264574812160": {
       "rank": "free",
@@ -7257,7 +7813,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1037495456273547414": {
       "rank": "free",
@@ -7283,7 +7841,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1420663031766974537": {
       "rank": "free",
@@ -7309,7 +7869,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1402519130539561032": {
       "rank": "free",
@@ -7335,7 +7897,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1283056124400238675": {
       "rank": "free",
@@ -7361,7 +7925,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "482664771531964426": {
       "rank": "free",
@@ -7387,7 +7953,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "245969587626049537": {
       "rank": "free",
@@ -7413,7 +7981,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "564731290234912780": {
       "rank": "free",
@@ -7439,7 +8009,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "884038194780323890": {
       "rank": "free",
@@ -7465,7 +8037,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1167856870258638919": {
       "rank": "free",
@@ -7491,7 +8065,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1536833672312000532": {
       "rank": "free",
@@ -7517,7 +8093,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1386615307879317587": {
       "rank": "free",
@@ -7543,7 +8121,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "837692190796152932": {
       "rank": "free",
@@ -7569,7 +8149,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1251311070828691489": {
       "rank": "free",
@@ -7595,7 +8177,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1188863847969329174": {
       "rank": "free",
@@ -7621,7 +8205,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "564441516005654548": {
       "rank": "free",
@@ -7647,7 +8233,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1233465321214574604": {
       "rank": "free",
@@ -7673,7 +8261,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "694581172327415908": {
       "rank": "free",
@@ -7699,7 +8289,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1300530856611414016": {
       "rank": "free",
@@ -7725,7 +8317,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1571589837977428314": {
       "rank": "free",
@@ -7751,7 +8345,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1376122642603442259": {
       "rank": "free",
@@ -7777,7 +8373,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1385315795684556863": {
       "rank": "free",
@@ -7803,7 +8401,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1570456553843327008": {
       "rank": "free",
@@ -7831,7 +8431,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1523222277955522708": {
       "rank": "free",
@@ -7857,7 +8459,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "830096345338740737": {
       "rank": "free",
@@ -7883,7 +8487,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1121859070488498196": {
       "rank": "free",
@@ -7909,7 +8515,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "756481777702535260": {
       "rank": "free",
@@ -7935,7 +8543,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1216712111762440314": {
       "rank": "free",
@@ -7961,7 +8571,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "732907957830025256": {
       "rank": "free",
@@ -7987,7 +8599,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "981510727993008139": {
       "rank": "free",
@@ -8013,7 +8627,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1038714429325447218": {
       "rank": "free",
@@ -8039,7 +8655,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1218811241296953438": {
       "rank": "free",
@@ -8065,7 +8683,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1423199711422185472": {
       "rank": "free",
@@ -8091,7 +8711,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1571322112591794230": {
       "rank": "free",
@@ -8117,7 +8739,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "566547114981720065": {
       "rank": "free",
@@ -8143,7 +8767,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1124536231372525708": {
       "rank": "free",
@@ -8169,7 +8795,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "925824176370110525": {
       "rank": "free",
@@ -8195,7 +8823,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1432714361818058815": {
       "rank": "free",
@@ -8221,7 +8851,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1513140446988079265": {
       "rank": "free",
@@ -8247,7 +8879,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1129147167341297804": {
       "rank": "free",
@@ -8273,7 +8907,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1344689515255562280": {
       "rank": "free",
@@ -8299,7 +8935,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1502279389986029618": {
       "rank": "free",
@@ -8325,7 +8963,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1481932342842097726": {
       "rank": "free",
@@ -8351,7 +8991,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1380022765717028978": {
       "rank": "free",
@@ -8377,7 +9019,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "373136787926941696": {
       "rank": "free",
@@ -8403,7 +9047,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1289886702709772370": {
       "rank": "free",
@@ -8429,7 +9075,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "762197964726599720": {
       "rank": "free",
@@ -8455,7 +9103,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1403748806616416360": {
       "rank": "free",
@@ -8481,7 +9131,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "769189080549818447": {
       "rank": "free",
@@ -8507,7 +9159,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1110233794608386048": {
       "rank": "free",
@@ -8533,7 +9187,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "296956029361455105": {
       "rank": "free",
@@ -8559,7 +9215,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1342199104314409065": {
       "rank": "free",
@@ -8585,7 +9243,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "747018728658698321": {
       "rank": "free",
@@ -8611,7 +9271,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1553740204182081572": {
       "rank": "free",
@@ -8637,7 +9299,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1430164324994781215": {
       "rank": "free",
@@ -8663,7 +9327,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1514809526472151073": {
       "rank": "free",
@@ -8689,7 +9355,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1380556554914500708": {
       "rank": "free",
@@ -8715,7 +9383,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "971769018669207572": {
       "rank": "free",
@@ -8741,7 +9411,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "684126802083577875": {
       "rank": "customer",
@@ -8767,7 +9439,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1254720065119715338": {
       "rank": "customer",
@@ -8793,7 +9467,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1402971399697596446": {
       "rank": "free",
@@ -8819,7 +9495,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1133360714933882992": {
       "rank": "free",
@@ -8845,7 +9523,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1379148470274887760": {
       "rank": "free",
@@ -8871,7 +9551,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1435387518416846939": {
       "rank": "free",
@@ -8897,7 +9579,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1548455943401115672": {
       "rank": "customer",
@@ -8923,7 +9607,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "931809082594177025": {
       "rank": "free",
@@ -8949,7 +9635,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1346135156821594122": {
       "rank": "free",
@@ -8975,7 +9663,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1458833153601835070": {
       "rank": "free",
@@ -9001,7 +9691,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1571488043964047440": {
       "rank": "free",
@@ -9027,7 +9719,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1163531764413763604": {
       "rank": "free",
@@ -9053,7 +9747,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1562693701916950609": {
       "rank": "free",
@@ -9079,7 +9775,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "839090805439201290": {
       "rank": "free",
@@ -9105,7 +9803,9 @@
       "youtubeLink": "",
       "statusColor": "#DCE6F5",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     },
     "1283481476507238454": {
       "rank": "free",
@@ -9131,7 +9831,9 @@
       "flagAnimationEnabled": true,
       "flagAnimationStyle": "wave",
       "profileNameplate": "none",
-      "profileFrame": "none"
+      "profileFrame": "none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493"
     }
   }
 }
