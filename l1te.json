@@ -8,7 +8,7 @@
       "hwid": "9c4d633533344fe23b0140246b3243714237b8bb87758025d72fbb16f47b0527",
       "ipadresse": "8440d9917dfd0d278159db3e7c59361d2515b5f5340c28b269e1b15924c7b4db",
       "expires": "never",
-      "rank": "admin",
+      "rank": "team",
       "paid": false,
       "layoutkeys": "",
       "subscription": false
@@ -31,7 +31,7 @@
       "hwid": "dd7c730c55c0ac12e89d379e91f8c666b34180ca50098c25705c708afec2d447",
       "ipadresse": "f6166f7c6ed6a514ec310948038084110727e521ef19ea12f31559365055f07f",
       "expires": "never",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -42,7 +42,7 @@
       "hwid": "a44c7d9a2c8e957fbce01fe6810e214d999a2bd421808835cd5f2d73b8e98544",
       "ipadresse": "dbe202b6e2c9fe714098926958f85943487b6def1604a1705af2c53e2808e02c",
       "expires": "never",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
       "layoutkeys": ""
     },
@@ -53,7 +53,7 @@
       "hwid": "c4348ca54db2e15dcfedc4d0822c31c4dc4e67da408e5dbcceb54d24aa71f158",
       "ipadresse": "4436f85b6737841180463340f2babf85516ab2ee25f9000332ce5578043a5382",
       "expires": "2026-11-08 19:38:00",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
       "layoutkeys": ""
     },
@@ -65,7 +65,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-14T08:51:48+00:00",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
       "layoutkeys": ""
     },
@@ -89,7 +89,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-14T16:08:26+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -113,7 +113,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-14T20:01:05+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -221,7 +221,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-22T09:20:09+00:00",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
       "layoutkeys": ""
     },
@@ -305,7 +305,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-22T12:06:21+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -317,7 +317,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-22T12:17:14+00:00",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
       "layoutkeys": ""
     },
@@ -353,7 +353,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-22T12:30:24+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -377,7 +377,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-22T16:11:42+00:00",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
       "layoutkeys": ""
     },
@@ -509,7 +509,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T07:53:11+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -533,7 +533,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T09:06:41+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -593,7 +593,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T11:24:35+00:00",
-      "rank": "free",
+      "rank": "premium",
       "paid": false,
       "layoutkeys": ""
     },
@@ -617,7 +617,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T11:40:54+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -677,7 +677,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T13:41:50+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -689,7 +689,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T13:42:12+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -701,7 +701,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T13:54:19+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -773,7 +773,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T15:58:04+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -785,7 +785,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T16:45:13+00:00",
-      "rank": "free",
+      "rank": "creator",
       "paid": false,
       "layoutkeys": ""
     },
@@ -1133,7 +1133,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-24T16:57:35+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -1337,7 +1337,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-25T17:01:20+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -1613,7 +1613,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-26T20:51:28+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -1625,7 +1625,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-26T22:16:06+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -1637,7 +1637,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-27T00:54:38+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -1913,7 +1913,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-28T12:49:31+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -2058,7 +2058,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-29T00:08:23+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -2154,7 +2154,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-29T12:21:10+00:00",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
       "layoutkeys": ""
     },
@@ -2226,7 +2226,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-29T19:28:38+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -2310,7 +2310,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-30T18:44:00+00:00",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
       "layoutkeys": ""
     },
@@ -2622,7 +2622,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-12-03T07:45:59+00:00",
-      "rank": "free",
+      "rank": "creator",
       "paid": false,
       "layoutkeys": ""
     },
@@ -2682,7 +2682,7 @@
       "ipadresse": "c1e3446c630c2af5e7f8259bdf3025442b9950b52b3ce82d6a4bfd0cdc8b7f88",
       "expires": "never",
       "created": "2026-12-03T19:05:44+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -2826,7 +2826,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-12-05T03:23:56+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "layoutkeys": ""
     },
@@ -2850,7 +2850,7 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-12-05T07:49:49+00:00",
-      "rank": "free",
+      "rank": "creator",
       "paid": false,
       "layoutkeys": ""
     },
@@ -2874,7 +2874,7 @@
       "ipadresse": "e43a86bfc82e9a6b7429471263d27c699b030b93cde37a069a19acb3e5de0af8",
       "expires": "never",
       "created": "2026-12-05T12:41:21+00:00",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
       "layoutkeys": ""
     },
@@ -3053,7 +3053,7 @@
       "hwid": "6beae27d32fa4aa8375fe0b968f3645792c95ac2cd2f0041c42ac8dbd333ecad",
       "ipadresse": "58386f2193898ffb3c3873884016bc537d5060a121809cb5afb9bb7b125cbdb9",
       "expires": "never",
-      "rank": "free",
+      "rank": "creator",
       "paid": false,
       "subscription": false,
       "layoutkeys": ""
@@ -3167,7 +3167,7 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "never",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
@@ -3180,7 +3180,7 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "never",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
@@ -3245,7 +3245,7 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "never",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
