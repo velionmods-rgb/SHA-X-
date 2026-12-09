@@ -3341,6 +3341,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-09T14:43:29+00:00"
+    },
+    {
+      "key": "35U2-ACCV-X5XN-G28P",
+      "discord": "1283481476507238454",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-09T16:48:25+00:00"
     }
   ]
 }
