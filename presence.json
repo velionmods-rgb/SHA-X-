@@ -1,12 +1,12 @@
 {
-  "updated": 1796827403,
+  "updated": 1796828685,
   "users": {
     "595966936307990529": {
       "rank": "admin",
-      "server": "",
-      "lastSeen": 1796826174,
+      "server": "Unknown",
+      "lastSeen": 1796828680,
       "lastServer": "Unknown",
-      "lastServerAt": 1796826153,
+      "lastServerAt": 1796828680,
       "friends": [
         "1323640033462321204"
       ],
@@ -23,7 +23,9 @@
       "profileBundle": "bundle_chrome",
       "nameColor": "#FFFFFF",
       "nameFont": "inter",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1110137253180751892": {
       "rank": "creator",
@@ -43,7 +45,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1398961920488509482": {
       "rank": "creator",
@@ -63,7 +67,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1021344132167385118": {
       "rank": "free",
@@ -83,7 +89,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1022514410402631820": {
       "rank": "free",
@@ -103,7 +111,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1024013831690792960": {
       "rank": "free",
@@ -123,7 +133,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1044003462746230866": {
       "rank": "free",
@@ -143,7 +155,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1046484556523524229": {
       "rank": "free",
@@ -163,7 +177,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1052130630860820480": {
       "rank": "free",
@@ -183,7 +199,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1052320419715219486": {
       "rank": "customer",
@@ -203,7 +221,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1071360363129479208": {
       "rank": "free",
@@ -223,7 +243,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1073261282666496111": {
       "rank": "free",
@@ -243,7 +265,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1077685959665143968": {
       "rank": "free",
@@ -263,7 +287,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1079081164842745866": {
       "rank": "customer",
@@ -283,7 +309,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1092035020509696020": {
       "rank": "free",
@@ -303,7 +331,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1093949709900591105": {
       "rank": "free",
@@ -323,7 +353,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1102567818819547207": {
       "rank": "free",
@@ -343,7 +375,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1114490286937210930": {
       "rank": "free",
@@ -363,7 +397,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1118047935679176774": {
       "rank": "free",
@@ -383,7 +419,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1125800752737173606": {
       "rank": "free",
@@ -403,7 +441,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1128415686876725330": {
       "rank": "free",
@@ -423,7 +463,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1129387492051800176": {
       "rank": "free",
@@ -443,7 +485,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1134601058354733076": {
       "rank": "free",
@@ -463,7 +507,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1140595893599490060": {
       "rank": "free",
@@ -483,7 +529,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1157678146204733510": {
       "rank": "free",
@@ -503,7 +551,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1158275123133034499": {
       "rank": "free",
@@ -523,7 +573,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1161166359644876860": {
       "rank": "free",
@@ -543,7 +595,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1162067900350341200": {
       "rank": "free",
@@ -563,7 +617,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1162390905626579034": {
       "rank": "free",
@@ -583,7 +639,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1165728587001888909": {
       "rank": "free",
@@ -603,7 +661,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1170297309964292180": {
       "rank": "free",
@@ -623,7 +683,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1173766958341169253": {
       "rank": "free",
@@ -643,7 +705,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1174654542663663658": {
       "rank": "free",
@@ -663,7 +727,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1183855451113263195": {
       "rank": "free",
@@ -683,7 +749,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1188192458790674526": {
       "rank": "free",
@@ -703,7 +771,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1188589689725268109": {
       "rank": "free",
@@ -723,7 +793,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1193660343671591024": {
       "rank": "free",
@@ -743,7 +815,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1195417859669622794": {
       "rank": "customer",
@@ -763,7 +837,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1203280559418122345": {
       "rank": "customer",
@@ -783,7 +859,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1204042853916086312": {
       "rank": "free",
@@ -803,7 +881,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1212017471465193473": {
       "rank": "customer",
@@ -823,7 +903,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1212415439414628403": {
       "rank": "creator",
@@ -843,7 +925,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1218212550811058206": {
       "rank": "free",
@@ -863,7 +947,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1218570088370802794": {
       "rank": "free",
@@ -883,7 +969,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1219431642452594729": {
       "rank": "free",
@@ -903,7 +991,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1228666901710770236": {
       "rank": "customer",
@@ -923,7 +1013,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1229835428732076142": {
       "rank": "free",
@@ -943,7 +1035,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1231597988808360006": {
       "rank": "free",
@@ -963,7 +1057,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1237437802858156065": {
       "rank": "free",
@@ -983,7 +1079,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1238345349710745613": {
       "rank": "free",
@@ -1003,7 +1101,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1246449073205149731": {
       "rank": "free",
@@ -1023,7 +1123,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1252609023732224020": {
       "rank": "free",
@@ -1043,7 +1145,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1255888754690883669": {
       "rank": "free",
@@ -1063,7 +1167,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1259788075601756276": {
       "rank": "team",
@@ -1083,7 +1189,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1261435604688703538": {
       "rank": "team",
@@ -1103,7 +1211,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1268874450535846051": {
       "rank": "free",
@@ -1123,7 +1233,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1269594485323464816": {
       "rank": "free",
@@ -1143,7 +1255,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1274762006779658270": {
       "rank": "free",
@@ -1163,7 +1277,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1275127654739345488": {
       "rank": "customer",
@@ -1183,7 +1299,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1286922340218835056": {
       "rank": "free",
@@ -1203,7 +1321,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1292309936377823285": {
       "rank": "free",
@@ -1223,7 +1343,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1292567807732744207": {
       "rank": "free",
@@ -1243,7 +1365,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1293473606185254929": {
       "rank": "free",
@@ -1263,7 +1387,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1294694314911207427": {
       "rank": "free",
@@ -1283,7 +1409,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1296179918232748034": {
       "rank": "free",
@@ -1303,7 +1431,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1298547316529172491": {
       "rank": "team",
@@ -1323,7 +1453,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1298730032570699780": {
       "rank": "free",
@@ -1343,7 +1475,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1299286221628903434": {
       "rank": "free",
@@ -1363,7 +1497,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1301863920801419404": {
       "rank": "free",
@@ -1383,7 +1519,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1304555632082550797": {
       "rank": "free",
@@ -1403,7 +1541,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1306905977844404245": {
       "rank": "free",
@@ -1423,7 +1563,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1315051925095579761": {
       "rank": "free",
@@ -1443,7 +1585,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1317445432900849676": {
       "rank": "free",
@@ -1463,7 +1607,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1323640033462321204": {
       "rank": "free",
@@ -1485,7 +1631,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1324795717503422536": {
       "rank": "free",
@@ -1505,7 +1653,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1333038466468155422": {
       "rank": "free",
@@ -1525,7 +1675,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1335678524182233118": {
       "rank": "free",
@@ -1545,7 +1697,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1335848967963021393": {
       "rank": "free",
@@ -1565,7 +1719,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1336708645047500914": {
       "rank": "free",
@@ -1585,7 +1741,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1345256472891883613": {
       "rank": "free",
@@ -1605,7 +1763,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1352622247117848597": {
       "rank": "free",
@@ -1625,7 +1785,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1360200538255397015": {
       "rank": "customer",
@@ -1645,7 +1807,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1363843342672330842": {
       "rank": "free",
@@ -1665,7 +1829,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1364629843236618417": {
       "rank": "free",
@@ -1685,7 +1851,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1365152823200714762": {
       "rank": "free",
@@ -1705,7 +1873,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1365335010969780405": {
       "rank": "free",
@@ -1725,7 +1895,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1368286023146147881": {
       "rank": "customer",
@@ -1745,7 +1917,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1368937082353090570": {
       "rank": "free",
@@ -1765,7 +1939,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1373613673796337744": {
       "rank": "free",
@@ -1785,7 +1961,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1375106243022163998": {
       "rank": "free",
@@ -1805,7 +1983,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1380580801724420349": {
       "rank": "free",
@@ -1825,7 +2005,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1384190699838373920": {
       "rank": "customer",
@@ -1845,7 +2027,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1387371433298235403": {
       "rank": "free",
@@ -1865,7 +2049,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1388852768139382875": {
       "rank": "free",
@@ -1885,7 +2071,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1389710086850744371": {
       "rank": "free",
@@ -1905,7 +2093,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1397933643988729957": {
       "rank": "free",
@@ -1925,7 +2115,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1400650004095303822": {
       "rank": "customer",
@@ -1945,7 +2137,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1404157318769410189": {
       "rank": "free",
@@ -1965,7 +2159,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1405425541930024991": {
       "rank": "free",
@@ -1985,7 +2181,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1411497593749504041": {
       "rank": "free",
@@ -2005,7 +2203,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1415332442616631366": {
       "rank": "free",
@@ -2025,7 +2225,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1415466768318726337": {
       "rank": "free",
@@ -2045,7 +2247,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1417384998067109989": {
       "rank": "free",
@@ -2065,7 +2269,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1423903011264008314": {
       "rank": "free",
@@ -2085,7 +2291,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1428060937713352815": {
       "rank": "free",
@@ -2105,7 +2313,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1435278462079340736": {
       "rank": "free",
@@ -2125,7 +2335,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1439701081327403098": {
       "rank": "free",
@@ -2145,7 +2357,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1440025614336790602": {
       "rank": "free",
@@ -2165,7 +2379,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1444035820087545947": {
       "rank": "free",
@@ -2185,7 +2401,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1445084939497504941": {
       "rank": "free",
@@ -2205,7 +2423,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1445538428740702334": {
       "rank": "free",
@@ -2225,7 +2445,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1446840930161266739": {
       "rank": "free",
@@ -2245,7 +2467,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1450181971744526583": {
       "rank": "free",
@@ -2265,7 +2489,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1450814327861940386": {
       "rank": "free",
@@ -2285,7 +2511,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1460450906360516827": {
       "rank": "free",
@@ -2305,7 +2533,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1464710488007901400": {
       "rank": "free",
@@ -2325,7 +2555,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1465297876736282870": {
       "rank": "free",
@@ -2345,7 +2577,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1468434871952347226": {
       "rank": "free",
@@ -2365,7 +2599,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1477644010255421521": {
       "rank": "free",
@@ -2385,7 +2621,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1478397468155711611": {
       "rank": "free",
@@ -2405,7 +2643,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1479562078925754388": {
       "rank": "customer",
@@ -2425,7 +2665,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1481457061882626090": {
       "rank": "free",
@@ -2445,7 +2687,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1483759908460560425": {
       "rank": "customer",
@@ -2465,7 +2709,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1484935757918502942": {
       "rank": "free",
@@ -2485,7 +2731,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1486179923021402204": {
       "rank": "free",
@@ -2505,7 +2753,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1489617520297115782": {
       "rank": "free",
@@ -2525,7 +2775,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1496125141745274890": {
       "rank": "free",
@@ -2545,7 +2797,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1499193471192273077": {
       "rank": "free",
@@ -2565,7 +2819,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1502749296829661348": {
       "rank": "free",
@@ -2585,7 +2841,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1505562599603965992": {
       "rank": "premium",
@@ -2605,7 +2863,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1506118272745996388": {
       "rank": "free",
@@ -2625,7 +2885,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1508076920057757886": {
       "rank": "free",
@@ -2645,7 +2907,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1509593033539321987": {
       "rank": "free",
@@ -2665,7 +2929,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1510773906946916412": {
       "rank": "free",
@@ -2685,7 +2951,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1511464124041789581": {
       "rank": "free",
@@ -2705,7 +2973,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1513949805695471616": {
       "rank": "free",
@@ -2725,7 +2995,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1515390519231119514": {
       "rank": "customer",
@@ -2745,7 +3017,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1516473307355021523": {
       "rank": "free",
@@ -2765,7 +3039,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1520025630547116088": {
       "rank": "free",
@@ -2785,7 +3061,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1523093690107826196": {
       "rank": "free",
@@ -2805,7 +3083,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1523678389704200264": {
       "rank": "free",
@@ -2825,7 +3105,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1525395582812819479": {
       "rank": "free",
@@ -2845,7 +3127,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1525572842819813416": {
       "rank": "free",
@@ -2865,7 +3149,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1525588307105419304": {
       "rank": "free",
@@ -2885,7 +3171,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1526288833774092302": {
       "rank": "free",
@@ -2905,7 +3193,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1527997209436487770": {
       "rank": "free",
@@ -2925,7 +3215,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1529502944922304703": {
       "rank": "free",
@@ -2945,7 +3237,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1530164336847224863": {
       "rank": "team",
@@ -2965,7 +3259,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1530677020290187265": {
       "rank": "free",
@@ -2985,7 +3281,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1534180826751696929": {
       "rank": "free",
@@ -3005,7 +3303,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1535547882914979861": {
       "rank": "free",
@@ -3025,7 +3325,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1535639960432934993": {
       "rank": "free",
@@ -3045,7 +3347,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1535658912651546705": {
       "rank": "creator",
@@ -3065,7 +3369,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1536328740013998150": {
       "rank": "free",
@@ -3085,7 +3391,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1537444521430749319": {
       "rank": "free",
@@ -3105,7 +3413,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1538808251943096402": {
       "rank": "free",
@@ -3125,7 +3435,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1541317538548289576": {
       "rank": "free",
@@ -3145,7 +3457,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1541850225717805218": {
       "rank": "free",
@@ -3165,7 +3479,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1543610507393507388": {
       "rank": "free",
@@ -3185,7 +3501,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1544851502718386238": {
       "rank": "free",
@@ -3205,7 +3523,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1544897903259291730": {
       "rank": "free",
@@ -3225,7 +3545,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1545493492133011542": {
       "rank": "free",
@@ -3245,7 +3567,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1546476482623176712": {
       "rank": "free",
@@ -3265,7 +3589,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1546481322057400360": {
       "rank": "free",
@@ -3285,7 +3611,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1548320426890109018": {
       "rank": "free",
@@ -3305,7 +3633,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1549060041779187813": {
       "rank": "free",
@@ -3325,7 +3655,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1550177629485801586": {
       "rank": "team",
@@ -3345,7 +3677,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1552486622615048285": {
       "rank": "free",
@@ -3365,7 +3699,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1552759746803671162": {
       "rank": "free",
@@ -3385,7 +3721,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1554105129370914928": {
       "rank": "free",
@@ -3405,7 +3743,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1554153183171838075": {
       "rank": "free",
@@ -3425,7 +3765,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1554184542271701033": {
       "rank": "free",
@@ -3445,7 +3787,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1554206214311649421": {
       "rank": "free",
@@ -3465,7 +3809,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1556702934476267664": {
       "rank": "creator",
@@ -3485,7 +3831,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1557140788058525696": {
       "rank": "free",
@@ -3505,7 +3853,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1557488042980282403": {
       "rank": "customer",
@@ -3525,7 +3875,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1562554072052277278": {
       "rank": "creator",
@@ -3545,7 +3897,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1564961465041944641": {
       "rank": "free",
@@ -3565,7 +3919,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1565788113979048140": {
       "rank": "free",
@@ -3585,7 +3941,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1566461067838754939": {
       "rank": "free",
@@ -3605,7 +3963,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1566519632444264661": {
       "rank": "free",
@@ -3625,7 +3985,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1567250252023734283": {
       "rank": "free",
@@ -3645,7 +4007,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1567843280648142872": {
       "rank": "free",
@@ -3665,7 +4029,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1568385376064774216": {
       "rank": "free",
@@ -3685,7 +4051,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1568609448296194060": {
       "rank": "free",
@@ -3705,7 +4073,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1571201722184110233": {
       "rank": "free",
@@ -3725,7 +4095,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1573303029724217429": {
       "rank": "free",
@@ -3745,7 +4117,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1574524269378011159": {
       "rank": "free",
@@ -3765,7 +4139,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1575099575541432351": {
       "rank": "free",
@@ -3785,7 +4161,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1576486266294239325": {
       "rank": "free",
@@ -3805,7 +4183,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1576636912301641749": {
       "rank": "free",
@@ -3825,7 +4205,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1576694914098405429": {
       "rank": "free",
@@ -3845,7 +4227,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1578527176922501356": {
       "rank": "free",
@@ -3865,7 +4249,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1578605005873750088": {
       "rank": "free",
@@ -3885,7 +4271,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "321805464524292096": {
       "rank": "free",
@@ -3905,7 +4293,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "414139047309475851": {
       "rank": "free",
@@ -3925,7 +4315,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "426101109124366366": {
       "rank": "free",
@@ -3945,7 +4337,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "448113376501956618": {
       "rank": "customer",
@@ -3965,7 +4359,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "453989567557664783": {
       "rank": "free",
@@ -3985,7 +4381,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "495542434403450880": {
       "rank": "team",
@@ -4005,7 +4403,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "523556145932009492": {
       "rank": "customer",
@@ -4025,7 +4425,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "544094265840500757": {
       "rank": "free",
@@ -4045,7 +4447,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "566898284120244234": {
       "rank": "free",
@@ -4065,7 +4469,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "576824461769179146": {
       "rank": "free",
@@ -4085,7 +4491,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "577220831415894027": {
       "rank": "free",
@@ -4105,7 +4513,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "645253652617101312": {
       "rank": "free",
@@ -4125,7 +4535,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "665255720920547368": {
       "rank": "free",
@@ -4145,7 +4557,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "679828070043222023": {
       "rank": "free",
@@ -4165,7 +4579,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "707229512039006208": {
       "rank": "free",
@@ -4185,7 +4601,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "707716797822140456": {
       "rank": "free",
@@ -4205,7 +4623,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "710246123360747522": {
       "rank": "free",
@@ -4225,7 +4645,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "711860515948986401": {
       "rank": "customer",
@@ -4245,7 +4667,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "715199001791561811": {
       "rank": "free",
@@ -4265,7 +4689,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "738082865715347566": {
       "rank": "customer",
@@ -4285,7 +4711,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "748845612908150846": {
       "rank": "free",
@@ -4305,7 +4733,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "751401968383164427": {
       "rank": "free",
@@ -4325,7 +4755,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "763469260554108940": {
       "rank": "free",
@@ -4345,7 +4777,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "767763590987120690": {
       "rank": "free",
@@ -4365,7 +4799,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "778919330444083202": {
       "rank": "free",
@@ -4385,7 +4821,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "793800253261611018": {
       "rank": "free",
@@ -4405,7 +4843,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "802511507756941364": {
       "rank": "free",
@@ -4425,7 +4865,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "802828444517400576": {
       "rank": "free",
@@ -4445,7 +4887,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "806456071546863627": {
       "rank": "customer",
@@ -4465,7 +4909,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "807392661317091399": {
       "rank": "free",
@@ -4485,7 +4931,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "808431386137722900": {
       "rank": "free",
@@ -4505,7 +4953,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "812694063047508019": {
       "rank": "free",
@@ -4525,7 +4975,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "815227502322515988": {
       "rank": "free",
@@ -4545,7 +4997,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "825220741376376893": {
       "rank": "free",
@@ -4565,7 +5019,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "836920150385098792": {
       "rank": "free",
@@ -4585,7 +5041,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "839185234612060170": {
       "rank": "free",
@@ -4605,7 +5063,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "839415942319570946": {
       "rank": "free",
@@ -4625,7 +5085,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "840346706004410410": {
       "rank": "team",
@@ -4645,7 +5107,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "847457790061969508": {
       "rank": "free",
@@ -4665,7 +5129,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "872941724639572019": {
       "rank": "free",
@@ -4685,7 +5151,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "875001725583495208": {
       "rank": "free",
@@ -4705,7 +5173,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "882878796313788467": {
       "rank": "free",
@@ -4725,7 +5195,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "883394172705452033": {
       "rank": "free",
@@ -4745,7 +5217,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "885940348776484905": {
       "rank": "free",
@@ -4765,7 +5239,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "900827237857783869": {
       "rank": "free",
@@ -4785,7 +5261,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "910567708528103444": {
       "rank": "free",
@@ -4805,7 +5283,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "919569204661858384": {
       "rank": "free",
@@ -4825,7 +5305,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "924585177840238602": {
       "rank": "free",
@@ -4845,7 +5327,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "926548687675592765": {
       "rank": "free",
@@ -4865,7 +5349,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "942453753234206761": {
       "rank": "free",
@@ -4885,7 +5371,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "943594443708186735": {
       "rank": "free",
@@ -4905,7 +5393,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "950838095358590976": {
       "rank": "free",
@@ -4925,7 +5415,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "951106535323471883": {
       "rank": "free",
@@ -4945,7 +5437,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "951143803732000778": {
       "rank": "free",
@@ -4965,7 +5459,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "952455992875024436": {
       "rank": "free",
@@ -4985,7 +5481,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "962352910946152478": {
       "rank": "free",
@@ -5005,7 +5503,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "964744146545967145": {
       "rank": "free",
@@ -5025,7 +5525,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "976049076208554034": {
       "rank": "customer",
@@ -5045,7 +5547,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "984741632853307422": {
       "rank": "customer",
@@ -5065,7 +5569,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "988037674508091483": {
       "rank": "free",
@@ -5085,7 +5591,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "989123078367899668": {
       "rank": "free",
@@ -5105,7 +5613,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "995056042180350012": {
       "rank": "free",
@@ -5125,7 +5635,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1567535873879187466": {
       "rank": "free",
@@ -5145,7 +5657,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1579647175263133811": {
       "rank": "free",
@@ -5165,7 +5679,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1577377495643193557": {
       "rank": "free",
@@ -5185,7 +5701,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1323660012404346931": {
       "rank": "free",
@@ -5205,7 +5723,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1114681293398089799": {
       "rank": "free",
@@ -5225,7 +5745,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1418313078176612372": {
       "rank": "free",
@@ -5245,7 +5767,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "602814988163481620": {
       "rank": "free",
@@ -5265,7 +5789,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "5959669363075990529": {
       "rank": "free",
@@ -5285,7 +5811,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "711943530125328474": {
       "rank": "free",
@@ -5305,7 +5833,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "872691336275427338": {
       "rank": "free",
@@ -5325,7 +5855,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1469800504971231433": {
       "rank": "free",
@@ -5345,7 +5877,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "702820558248869949": {
       "rank": "free",
@@ -5365,7 +5899,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1069342907582124133": {
       "rank": "free",
@@ -5385,7 +5921,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "999061888652562502": {
       "rank": "free",
@@ -5405,7 +5943,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1440380669317611591": {
       "rank": "free",
@@ -5425,7 +5965,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "682216913237049352": {
       "rank": "free",
@@ -5445,7 +5987,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1087859720255184956": {
       "rank": "free",
@@ -5465,7 +6009,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "817727191005659137": {
       "rank": "free",
@@ -5485,7 +6031,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1316519157965258813": {
       "rank": "free",
@@ -5505,7 +6053,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "295344209492443137": {
       "rank": "free",
@@ -5525,7 +6075,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1124729313468624936": {
       "rank": "free",
@@ -5545,7 +6097,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1460219752520880181": {
       "rank": "free",
@@ -5565,7 +6119,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "528972264574812160": {
       "rank": "free",
@@ -5585,7 +6141,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1037495456273547414": {
       "rank": "free",
@@ -5605,7 +6163,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1420663031766974537": {
       "rank": "free",
@@ -5625,7 +6185,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1402519130539561032": {
       "rank": "free",
@@ -5645,7 +6207,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1283056124400238675": {
       "rank": "free",
@@ -5665,7 +6229,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "482664771531964426": {
       "rank": "free",
@@ -5685,7 +6251,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "245969587626049537": {
       "rank": "free",
@@ -5705,7 +6273,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "564731290234912780": {
       "rank": "free",
@@ -5725,7 +6295,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "884038194780323890": {
       "rank": "free",
@@ -5745,7 +6317,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1167856870258638919": {
       "rank": "free",
@@ -5765,7 +6339,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1536833672312000532": {
       "rank": "free",
@@ -5785,7 +6361,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1386615307879317587": {
       "rank": "free",
@@ -5805,7 +6383,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "837692190796152932": {
       "rank": "free",
@@ -5825,7 +6405,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1251311070828691489": {
       "rank": "free",
@@ -5845,7 +6427,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1188863847969329174": {
       "rank": "free",
@@ -5865,7 +6449,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "564441516005654548": {
       "rank": "free",
@@ -5885,7 +6471,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1233465321214574604": {
       "rank": "free",
@@ -5905,7 +6493,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "694581172327415908": {
       "rank": "free",
@@ -5925,7 +6515,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1300530856611414016": {
       "rank": "free",
@@ -5945,7 +6537,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1571589837977428314": {
       "rank": "free",
@@ -5965,7 +6559,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1376122642603442259": {
       "rank": "free",
@@ -5985,7 +6581,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1385315795684556863": {
       "rank": "free",
@@ -6005,7 +6603,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1570456553843327008": {
       "rank": "free",
@@ -6027,7 +6627,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1523222277955522708": {
       "rank": "free",
@@ -6047,7 +6649,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "830096345338740737": {
       "rank": "free",
@@ -6067,7 +6671,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1121859070488498196": {
       "rank": "free",
@@ -6087,7 +6693,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "756481777702535260": {
       "rank": "free",
@@ -6107,7 +6715,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1216712111762440314": {
       "rank": "free",
@@ -6127,7 +6737,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "732907957830025256": {
       "rank": "free",
@@ -6147,7 +6759,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "981510727993008139": {
       "rank": "free",
@@ -6167,7 +6781,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1038714429325447218": {
       "rank": "free",
@@ -6187,7 +6803,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1218811241296953438": {
       "rank": "free",
@@ -6207,7 +6825,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1423199711422185472": {
       "rank": "free",
@@ -6227,7 +6847,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1571322112591794230": {
       "rank": "free",
@@ -6247,7 +6869,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "566547114981720065": {
       "rank": "free",
@@ -6267,7 +6891,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1124536231372525708": {
       "rank": "free",
@@ -6287,7 +6913,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "925824176370110525": {
       "rank": "free",
@@ -6307,7 +6935,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1432714361818058815": {
       "rank": "free",
@@ -6327,7 +6957,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1513140446988079265": {
       "rank": "free",
@@ -6347,7 +6979,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1129147167341297804": {
       "rank": "free",
@@ -6367,7 +7001,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1344689515255562280": {
       "rank": "free",
@@ -6387,7 +7023,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1502279389986029618": {
       "rank": "free",
@@ -6407,7 +7045,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1481932342842097726": {
       "rank": "free",
@@ -6427,7 +7067,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1380022765717028978": {
       "rank": "free",
@@ -6447,7 +7089,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "373136787926941696": {
       "rank": "free",
@@ -6467,7 +7111,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1289886702709772370": {
       "rank": "free",
@@ -6487,7 +7133,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "762197964726599720": {
       "rank": "free",
@@ -6507,7 +7155,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1403748806616416360": {
       "rank": "free",
@@ -6527,7 +7177,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "769189080549818447": {
       "rank": "free",
@@ -6547,7 +7199,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1110233794608386048": {
       "rank": "free",
@@ -6567,7 +7221,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "296956029361455105": {
       "rank": "free",
@@ -6587,7 +7243,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1342199104314409065": {
       "rank": "free",
@@ -6607,7 +7265,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "747018728658698321": {
       "rank": "free",
@@ -6627,7 +7287,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1553740204182081572": {
       "rank": "free",
@@ -6647,7 +7309,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1430164324994781215": {
       "rank": "free",
@@ -6667,7 +7331,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1514809526472151073": {
       "rank": "free",
@@ -6687,7 +7353,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1380556554914500708": {
       "rank": "free",
@@ -6707,7 +7375,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "971769018669207572": {
       "rank": "free",
@@ -6727,7 +7397,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "684126802083577875": {
       "rank": "customer",
@@ -6747,7 +7419,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1254720065119715338": {
       "rank": "customer",
@@ -6767,7 +7441,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1402971399697596446": {
       "rank": "free",
@@ -6787,7 +7463,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1133360714933882992": {
       "rank": "free",
@@ -6807,7 +7485,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1379148470274887760": {
       "rank": "free",
@@ -6827,7 +7507,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1435387518416846939": {
       "rank": "free",
@@ -6847,7 +7529,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1548455943401115672": {
       "rank": "customer",
@@ -6867,7 +7551,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "931809082594177025": {
       "rank": "free",
@@ -6887,7 +7573,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1346135156821594122": {
       "rank": "free",
@@ -6907,7 +7595,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1458833153601835070": {
       "rank": "free",
@@ -6927,7 +7617,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1571488043964047440": {
       "rank": "free",
@@ -6947,7 +7639,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1163531764413763604": {
       "rank": "free",
@@ -6967,7 +7661,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "1562693701916950609": {
       "rank": "free",
@@ -6987,7 +7683,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     },
     "839090805439201290": {
       "rank": "free",
@@ -7007,7 +7705,9 @@
       "profileBundle": "bundle_none",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
-      "customStatus": ""
+      "customStatus": "",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     }
   }
 }
