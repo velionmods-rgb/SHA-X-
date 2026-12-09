@@ -1,12 +1,12 @@
 {
-  "updated": 1796826083,
+  "updated": 1796826155,
   "users": {
     "595966936307990529": {
       "rank": "admin",
       "server": "Unknown",
-      "lastSeen": 1796826078,
+      "lastSeen": 1796826153,
       "lastServer": "Unknown",
-      "lastServerAt": 1796826078,
+      "lastServerAt": 1796826153,
       "friends": [
         "1323640033462321204"
       ],
@@ -23,7 +23,7 @@
       "profileBundle": "bundle_chrome",
       "nameColor": "#FFFFFF",
       "nameFont": "inter",
-      "customStatus": ""
+      "customStatus": "test"
     },
     "1110137253180751892": {
       "rank": "creator",
