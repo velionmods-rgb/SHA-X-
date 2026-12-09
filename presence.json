@@ -1,5 +1,5 @@
 {
-  "updated": 1796826180,
+  "updated": 1796827403,
   "users": {
     "595966936307990529": {
       "rank": "admin",
@@ -6970,6 +6970,26 @@
       "customStatus": ""
     },
     "1562693701916950609": {
+      "rank": "free",
+      "server": "",
+      "lastSeen": 0,
+      "lastServer": "",
+      "lastServerAt": 0,
+      "chatban": false,
+      "chatbantime": "",
+      "friends": [],
+      "incomingRequests": [],
+      "outgoingRequests": [],
+      "profileBanner": "banner_none",
+      "profileTag": "tag_none",
+      "profileEffect": "effect_none",
+      "avatarDecoration": "decoration_none",
+      "profileBundle": "bundle_none",
+      "nameColor": "#FFFFFF",
+      "nameFont": "default",
+      "customStatus": ""
+    },
+    "839090805439201290": {
       "rank": "free",
       "server": "",
       "lastSeen": 0,
