@@ -1,8 +1,8 @@
 {
-  "updated": 1796776847,
+  "updated": 1796776871,
   "users": {
     "595966936307990529": {
-      "rank": "admin",
+      "rank": "team",
       "server": "",
       "lastSeen": 1796776544,
       "lastServer": "Unknown",
@@ -186,7 +186,7 @@
       "customStatus": ""
     },
     "1052320419715219486": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -266,7 +266,7 @@
       "customStatus": ""
     },
     "1079081164842745866": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -746,7 +746,7 @@
       "customStatus": ""
     },
     "1195417859669622794": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -766,7 +766,7 @@
       "customStatus": ""
     },
     "1203280559418122345": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -806,7 +806,7 @@
       "customStatus": ""
     },
     "1212017471465193473": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -826,7 +826,7 @@
       "customStatus": ""
     },
     "1212415439414628403": {
-      "rank": "free",
+      "rank": "creator",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -906,7 +906,7 @@
       "customStatus": ""
     },
     "1228666901710770236": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -1066,7 +1066,7 @@
       "customStatus": ""
     },
     "1259788075601756276": {
-      "rank": "free",
+      "rank": "team",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -1086,7 +1086,7 @@
       "customStatus": ""
     },
     "1261435604688703538": {
-      "rank": "free",
+      "rank": "team",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -1166,7 +1166,7 @@
       "customStatus": ""
     },
     "1275127654739345488": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -1306,7 +1306,7 @@
       "customStatus": ""
     },
     "1298547316529172491": {
-      "rank": "free",
+      "rank": "team",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -1628,7 +1628,7 @@
       "customStatus": ""
     },
     "1360200538255397015": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -1728,7 +1728,7 @@
       "customStatus": ""
     },
     "1368286023146147881": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -1828,7 +1828,7 @@
       "customStatus": ""
     },
     "1384190699838373920": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -1928,7 +1928,7 @@
       "customStatus": ""
     },
     "1400650004095303822": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -2408,7 +2408,7 @@
       "customStatus": ""
     },
     "1479562078925754388": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -2448,7 +2448,7 @@
       "customStatus": ""
     },
     "1483759908460560425": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -2588,7 +2588,7 @@
       "customStatus": ""
     },
     "1505562599603965992": {
-      "rank": "free",
+      "rank": "premium",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -2728,7 +2728,7 @@
       "customStatus": ""
     },
     "1515390519231119514": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -2948,7 +2948,7 @@
       "customStatus": ""
     },
     "1530164336847224863": {
-      "rank": "free",
+      "rank": "team",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -3048,7 +3048,7 @@
       "customStatus": ""
     },
     "1535658912651546705": {
-      "rank": "free",
+      "rank": "creator",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -3328,7 +3328,7 @@
       "customStatus": ""
     },
     "1550177629485801586": {
-      "rank": "free",
+      "rank": "team",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -3468,7 +3468,7 @@
       "customStatus": ""
     },
     "1556702934476267664": {
-      "rank": "free",
+      "rank": "creator",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -3508,7 +3508,7 @@
       "customStatus": ""
     },
     "1557488042980282403": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -3528,7 +3528,7 @@
       "customStatus": ""
     },
     "1562554072052277278": {
-      "rank": "free",
+      "rank": "creator",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -3948,7 +3948,7 @@
       "customStatus": ""
     },
     "448113376501956618": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -3988,7 +3988,7 @@
       "customStatus": ""
     },
     "495542434403450880": {
-      "rank": "free",
+      "rank": "team",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -4008,7 +4008,7 @@
       "customStatus": ""
     },
     "523556145932009492": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -4228,7 +4228,7 @@
       "customStatus": ""
     },
     "711860515948986401": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -4268,7 +4268,7 @@
       "customStatus": ""
     },
     "738082865715347566": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -4448,7 +4448,7 @@
       "customStatus": ""
     },
     "806456071546863627": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -4628,7 +4628,7 @@
       "customStatus": ""
     },
     "840346706004410410": {
-      "rank": "free",
+      "rank": "team",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -5028,7 +5028,7 @@
       "customStatus": ""
     },
     "976049076208554034": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -5048,7 +5048,7 @@
       "customStatus": ""
     },
     "984741632853307422": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -6744,7 +6744,7 @@
       "customStatus": ""
     },
     "684126802083577875": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -6764,7 +6764,7 @@
       "customStatus": ""
     },
     "1254720065119715338": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
@@ -6864,7 +6864,7 @@
       "customStatus": ""
     },
     "1548455943401115672": {
-      "rank": "free",
+      "rank": "customer",
       "server": "",
       "lastSeen": 0,
       "lastServer": "",
