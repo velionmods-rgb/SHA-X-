@@ -1,12 +1,12 @@
 {
-  "updated": 1796834909,
+  "updated": 1796835131,
   "users": {
     "595966936307990529": {
       "rank": "admin",
-      "server": "",
-      "lastSeen": 1796833122,
+      "server": "Unknown",
+      "lastSeen": 1796835127,
       "lastServer": "Unknown",
-      "lastServerAt": 1796833086,
+      "lastServerAt": 1796835127,
       "friends": [
         "1323640033462321204"
       ],
@@ -19,7 +19,7 @@
       "profileBanner": "banner_anime_art_goku",
       "profileTag": "tag_anime_art_goku",
       "profileEffect": "effect_lightning_storm",
-      "avatarDecoration": "decoration_fire_ring",
+      "avatarDecoration": "decoration_none",
       "profileBundle": "bundle_chrome",
       "nameColor": "#FFFFFF",
       "nameFont": "inter",
