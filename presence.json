@@ -1,5 +1,5 @@
 {
-  "updated": 1796843982,
+  "updated": 1796844022,
   "users": {
     "595966936307990529": {
       "rank": "admin",
@@ -9834,6 +9834,34 @@
       "profileFrame": "none",
       "profileBannerColor1": "#253B66",
       "profileBannerColor2": "#704493"
+    },
+    "1380927907626619052": {
+      "rank": "free",
+      "server": "",
+      "lastSeen": 0,
+      "lastServer": "",
+      "lastServerAt": 0,
+      "chatban": false,
+      "chatbantime": "",
+      "friends": [],
+      "incomingRequests": [],
+      "outgoingRequests": [],
+      "profileBanner": "banner_none",
+      "profileTag": "tag_none",
+      "profileBannerColor1": "#253B66",
+      "profileBannerColor2": "#704493",
+      "profileEffect": "none",
+      "avatarDecoration": "none",
+      "profileNameplate": "none",
+      "profileFrame": "none",
+      "profileBundle": "none",
+      "nameColor": "#FFFFFF",
+      "nameFont": "default",
+      "customStatus": "",
+      "youtubeLink": "",
+      "statusColor": "#DCE6F5",
+      "flagAnimationEnabled": true,
+      "flagAnimationStyle": "wave"
     }
   }
 }
