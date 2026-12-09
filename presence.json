@@ -1,5 +1,5 @@
 {
-  "updated": 1796826155,
+  "updated": 1796826168,
   "users": {
     "595966936307990529": {
       "rank": "admin",
@@ -23,7 +23,7 @@
       "profileBundle": "bundle_chrome",
       "nameColor": "#FFFFFF",
       "nameFont": "inter",
-      "customStatus": "test"
+      "customStatus": ""
     },
     "1110137253180751892": {
       "rank": "creator",
