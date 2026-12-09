@@ -3354,6 +3354,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-09T16:48:25+00:00"
+    },
+    {
+      "key": "XRHW-QLST-QRS4-LEGU",
+      "discord": "1380927907626619052",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-09T19:20:18+00:00"
     }
   ]
 }
