@@ -1,5 +1,5 @@
 {
-  "updated": 1796777515,
+  "updated": 1796777527,
   "users": {
     "595966936307990529": {
       "rank": "admin",
@@ -16,11 +16,11 @@
       ],
       "chatban": false,
       "chatbantime": "",
-      "profileBanner": "banner_flag_tr",
-      "profileTag": "tag_flag_tr",
-      "profileEffect": "effect_none",
-      "avatarDecoration": "decoration_none",
-      "profileBundle": "bundle_none",
+      "profileBanner": "banner_anime_sakura",
+      "profileTag": "tag_anime_slayer",
+      "profileEffect": "effect_sakura_particles",
+      "avatarDecoration": "decoration_butterfly_frame",
+      "profileBundle": "bundle_sakura",
       "nameColor": "#FFFFFF",
       "nameFont": "default",
       "customStatus": ""
