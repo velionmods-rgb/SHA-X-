@@ -3369,6 +3369,18 @@
       "created": "2026-12-09T19:23:06+00:00"
     },
     {
+      "key": "nogger",
+      "discord": "595966936307990529",
+      "active": true,
+      "hwid": "9c4d633533344fe23b0140246b3243714237b8bb87758025d72fbb16f47b0527",
+      "ipadresse": "8440d9917dfd0d278159db3e7c59361d2515b5f5340c28b269e1b15924c7b4db",
+      "expires": "never",
+      "rank": "admin",
+      "paid": false,
+      "layoutkeys": "",
+      "subscription": false
+    },
+    {
       "key": "KNNY-PJWR-S5U9-7SBN",
       "discord": "1189239203880517769",
       "active": true,
