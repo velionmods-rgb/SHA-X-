@@ -360,7 +360,7 @@
     {
       "key": "889H-XTZ6-R1MA",
       "discord": "1517619659506061483",
-      "active": false,
+      "active": true,
       "hwid": "8a96cb3f753bc9ecb30a24c717cef98f62cf83d811a1e1480ec025f4bcae6429",
       "ipadresse": "",
       "expires": "never"
