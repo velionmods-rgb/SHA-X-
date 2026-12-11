@@ -380,9 +380,10 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-22T16:11:42+00:00",
-      "rank": "team",
+      "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "KHHC-NKYA-JGTP-NFMW",
