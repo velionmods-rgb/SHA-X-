@@ -3434,6 +3434,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-11T14:25:17+00:00"
+    },
+    {
+      "key": "EFWZ-LFRF-HWV9-NV4F",
+      "discord": "1308514867296337920",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-11T14:42:21+00:00"
     }
   ]
 }
