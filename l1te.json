@@ -3554,6 +3554,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-11T20:49:45+00:00"
+    },
+    {
+      "key": "WCT7-6Z2M-L2H5-YH8T",
+      "discord": "1487113675281141860",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-11T21:54:17+00:00"
     }
   ]
 }
