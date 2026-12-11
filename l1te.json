@@ -3596,6 +3596,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-11T22:47:43+00:00"
+    },
+    {
+      "key": "6C4S-RG4R-4W5D-4PTA",
+      "discord": "998324610808418414",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-11T23:21:22+00:00"
     }
   ]
 }
