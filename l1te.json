@@ -1638,9 +1638,10 @@
       "ipadresse": "5125aed73c0a1169062178f5a1451fe52e84ae8a87c41d9115290f958920deba",
       "expires": "never",
       "created": "2026-11-27T00:54:38+00:00",
-      "rank": "customer",
+      "rank": "team",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "X46M-HJ5V-6ANK-W9AL",
