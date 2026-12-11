@@ -3538,6 +3538,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-11T20:41:53+00:00"
+    },
+    {
+      "key": "UB67-7XYB-DLUM-QHKT",
+      "discord": "1184888254860890222",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-11T20:49:45+00:00"
     }
   ]
 }
