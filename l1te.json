@@ -3507,6 +3507,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-11T20:13:04+00:00"
+    },
+    {
+      "key": "GQQB-G9DW-566J-MBNA",
+      "discord": "1394017037311017066",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-11T20:39:09+00:00"
     }
   ]
 }
