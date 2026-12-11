@@ -3477,6 +3477,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-11T17:24:51+00:00"
+    },
+    {
+      "key": "NCG3-G7GD-JCMD-738J",
+      "discord": "443676700031844352",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-11T19:52:16+00:00"
     }
   ]
 }
