@@ -210,9 +210,11 @@
       "ipadresse": "3256b588e4a81ba49c6a1b0b0d7812ab179c27f1fcf1aa7657e1e947af5d8c62",
       "expires": "never",
       "created": "2026-11-22T09:19:27+00:00",
-      "rank": "free",
+      "rank": "premium",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": true,
+      "subscription": false
     },
     {
       "key": "VEJ9-YCDW-A7X2-PK2E",
