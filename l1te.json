@@ -3406,6 +3406,20 @@
       "layoutkeys": "",
       "created": "2026-12-11T11:37:38+00:00",
       "premium": false
+    },
+    {
+      "key": "E6Z2-NAER-8YCN-LCDK",
+      "discord": "1509879957030047764",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-11T12:15:56+00:00"
     }
   ]
 }
