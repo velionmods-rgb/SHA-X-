@@ -3392,6 +3392,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-09T21:12:04+00:00"
+    },
+    {
+      "key": "LDKX-S6Y8-X664-ND6J",
+      "discord": "210517615037251584",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-11T11:37:38+00:00"
     }
   ]
 }
