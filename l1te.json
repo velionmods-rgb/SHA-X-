@@ -89,9 +89,10 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-14T16:08:26+00:00",
-      "rank": "customer",
+      "rank": "team",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "23C2-X84V-9YV8-ER5P",
