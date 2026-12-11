@@ -797,9 +797,10 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T17:00:11+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "SQEU-AHJW-LT5Z-XUE5",
