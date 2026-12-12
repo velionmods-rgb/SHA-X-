@@ -3798,6 +3798,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-12T12:46:09+00:00"
+    },
+    {
+      "key": "4E6Q-5V8A-YTWW-ADEG",
+      "discord": "1308481096098385928",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-12T13:12:50+00:00"
     }
   ]
 }
