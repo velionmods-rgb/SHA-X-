@@ -3205,11 +3205,12 @@
       "hwid": "da8748d2d3d0db3ca11b5b7bc8639be3c481509fa8bfeb2a592b4a59c16613f5",
       "ipadresse": "028eb2ecd915a1b5796ee6bcd3bd574bbe3e62878e682c9a09bfd7fb36460cce",
       "expires": "never",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-08T17:18:37+00:00"
+      "created": "2026-12-08T17:18:37+00:00",
+      "premium": false
     },
     {
       "key": "HS4A-MD4X-4XHF-FCFE",
