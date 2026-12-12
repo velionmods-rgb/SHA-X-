@@ -3652,6 +3652,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-12T06:15:07+00:00"
+    },
+    {
+      "key": "3WR8-WWZT-9WDB-26PB",
+      "discord": "1294242128855306253",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-12T07:16:45+00:00"
     }
   ]
 }
