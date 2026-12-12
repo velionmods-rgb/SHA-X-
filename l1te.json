@@ -256,13 +256,14 @@
       "key": "XQVC-JZ2U-4SUP-W5Q5",
       "discord": "1428060937713352815",
       "active": true,
-      "hwid": "4e982557aea9d72422ab0713f532a3ac064b99385c968f34cf33cd7fad994698",
-      "ipadresse": "ff94f7dce2fb6aef46ac452b35c0d5856848036f4233425eaf552c5bbbd8ebe0",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "created": "2026-11-22T10:29:52+00:00",
       "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "last_binding_reset": "2026-12-12T07:35:48+00:00"
     },
     {
       "key": "EEMD-PZH4-Y3JX-5CWJ",
