@@ -3540,15 +3540,16 @@
       "key": "8FEN-DG5X-XXCQ-RMQF",
       "discord": "1552002383167623340",
       "active": true,
-      "hwid": "e70bfb4797c30f196d6154b33623f9b6420067c50937ff7b929c29ced7614a9a",
-      "ipadresse": "8b6512ed6b97a563a0710aa5ca19b8c2685a029941203b2e0a42e8dd839f54f0",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-11T20:41:53+00:00"
+      "created": "2026-12-11T20:41:53+00:00",
+      "last_binding_reset": "2026-12-12T15:30:09+00:00"
     },
     {
       "key": "UB67-7XYB-DLUM-QHKT",
