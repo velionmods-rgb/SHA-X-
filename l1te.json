@@ -3915,6 +3915,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-12T15:21:24+00:00"
+    },
+    {
+      "key": "2A7R-JP7W-HCBR-CUZU",
+      "discord": "1471929064305463306",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-12T16:08:07+00:00"
     }
   ]
 }
