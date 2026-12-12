@@ -388,6 +388,14 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "2026-12-15 15:00:00"
+    },
+    {
+      "key": "7OD7-IFU2-QRPW",
+      "discord": "1110137253180751892",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never"
     }
   ]
 }
