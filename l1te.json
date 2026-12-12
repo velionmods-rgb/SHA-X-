@@ -3863,15 +3863,16 @@
       "key": "KDCA-W5SZ-5H9G-5BEK",
       "discord": "1561328310196248589",
       "active": true,
-      "hwid": "86722a301223db88c3f4198cff202b98a4bb0efcf47b0f37e18d48cfdef2a826",
-      "ipadresse": "546fed921204c4a83b62a6577587c3e7c88959b00714001b55319eeb58038b59",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-12T14:44:03+00:00"
+      "created": "2026-12-12T14:44:03+00:00",
+      "last_binding_reset": "2026-12-12T15:31:15+00:00"
     },
     {
       "key": "6N9G-ECQD-F7PL-AM9M",
