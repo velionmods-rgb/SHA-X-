@@ -3111,14 +3111,15 @@
       "key": "BGSJ-F9Y5-L9EG-CHK5",
       "discord": "1579647175263133811",
       "active": true,
-      "hwid": "c01aae453eb18263bcd7002062b1d8a9310f1a3e49bf757c83b162be844d0ee8",
-      "ipadresse": "b8999f1a0524a91e1801405f7767c7f8342e035f7d4143ce9165c1fe2bcb77c5",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-08T01:22:36+00:00"
+      "created": "2026-12-08T01:22:36+00:00",
+      "last_binding_reset": "2026-12-12T13:48:33+00:00"
     },
     {
       "key": "QY8F-DFBU-PZ64-MW95",
