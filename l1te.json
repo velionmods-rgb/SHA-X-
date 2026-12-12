@@ -3075,13 +3075,14 @@
       "key": "OY2W-MA2S-6XU8-GAAM",
       "discord": "1044003462746230866",
       "active": true,
-      "hwid": "54bf0d19e6bd62670e1adf3f0d69257b31546c9aad66b6402868dcb6f7f93a0e",
-      "ipadresse": "b3077e41852cbb232fe8bdea7dd0a8c6376529284c8e408345d1d56a9377e229",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "paid": false,
       "subscription": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "last_binding_reset": "2026-12-12T16:43:37+00:00"
     },
     {
       "key": "OZ9N-FQW4-TPMF-6MDQ",
