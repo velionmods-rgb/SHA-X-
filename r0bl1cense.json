@@ -380,6 +380,14 @@
       "hwid": "2ee4db1f4fadca23518bd942076006f06fa47752d669ceb22a5671ed4f76fc7b",
       "ipadresse": "",
       "expires": "2026-12-14 11:00:00"
+    },
+    {
+      "key": "99IL-VPU1-9AVP",
+      "discord": "1579543137804878006",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "2026-12-15 15:00:00"
     }
   ]
 }
