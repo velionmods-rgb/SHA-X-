@@ -1876,9 +1876,11 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-28T10:40:51+00:00",
-      "rank": "free",
-      "paid": false,
-      "layoutkeys": ""
+      "rank": "premium",
+      "paid": true,
+      "layoutkeys": "",
+      "premium": true,
+      "subscription": false
     },
     {
       "key": "U6XD-H56Y-2X82-UPXS",
