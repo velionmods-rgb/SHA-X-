@@ -206,15 +206,16 @@
       "key": "NTP7-EAWX-AK8P-7HWM",
       "discord": "778919330444083202",
       "active": true,
-      "hwid": "416652f70282dfe878071d653a15c27017dac9c3d19fbb6dc64225f76dc13116",
-      "ipadresse": "3a4058f2788900c5f112609956cf7ab0a1fd7a5f3a05f9b71d47f07b8ec5d398",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "created": "2026-11-22T09:19:27+00:00",
       "rank": "premium",
       "paid": false,
       "layoutkeys": "",
       "premium": true,
-      "subscription": false
+      "subscription": false,
+      "last_binding_reset": "2026-12-12T09:50:00+00:00"
     },
     {
       "key": "VEJ9-YCDW-A7X2-PK2E",
