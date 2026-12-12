@@ -3934,6 +3934,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-12T16:08:07+00:00"
+    },
+    {
+      "key": "Q84Z-BZL3-F724-2VX4",
+      "discord": "1552006873744412724",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-12T18:52:55+00:00"
     }
   ]
 }
