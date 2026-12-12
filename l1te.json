@@ -3741,6 +3741,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-12T11:30:38+00:00"
+    },
+    {
+      "key": "F572-7T6X-SJPS-C7GD",
+      "discord": "1434692884493500526",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-12T12:08:36+00:00"
     }
   ]
 }
