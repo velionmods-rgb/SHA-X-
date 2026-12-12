@@ -3397,11 +3397,12 @@
       "hwid": "c6d82a10e4a4629f1e6cd914771a84a823c2b8db1e6f917d23d6346b4bf44503",
       "ipadresse": "f308fd9882aaa1b9c6eddc8b24dc2c287107c25d6f1fddfbee70df7e13927905",
       "expires": "never",
-      "rank": "customer",
+      "rank": "team",
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-09T21:12:04+00:00"
+      "created": "2026-12-09T21:12:04+00:00",
+      "premium": false
     },
     {
       "key": "LDKX-S6Y8-X664-ND6J",
