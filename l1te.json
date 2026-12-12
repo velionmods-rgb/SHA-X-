@@ -3019,11 +3019,12 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "never",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-06T15:13:58+00:00"
+      "created": "2026-12-06T15:13:58+00:00",
+      "premium": false
     },
     {
       "key": "KAU9-H56Z-K8DW-3C3S",
