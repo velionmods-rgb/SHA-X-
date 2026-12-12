@@ -1473,13 +1473,14 @@
       "key": "RC49-8T4V-ZG5C-LTE3",
       "discord": "1549060041779187813",
       "active": true,
-      "hwid": "756185f69efe27bb3e54010e72eb3f5cd8a9b20e22d2abfa4c513cf7265b2e28",
-      "ipadresse": "a077d0bc27f9569410e6c3d52763df7e4082a3c1dfa4989892b58f2d89842d06",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "created": "2026-11-26T02:43:59+00:00",
       "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "last_binding_reset": "2026-12-12T12:19:16+00:00"
     },
     {
       "key": "CUD9-LP4D-XE6Z-AT4W",
