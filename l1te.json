@@ -3857,6 +3857,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-12T14:07:50+00:00"
+    },
+    {
+      "key": "KDCA-W5SZ-5H9G-5BEK",
+      "discord": "1561328310196248589",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-12T14:44:03+00:00"
     }
   ]
 }
