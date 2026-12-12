@@ -3421,15 +3421,16 @@
       "key": "E6Z2-NAER-8YCN-LCDK",
       "discord": "1509879957030047764",
       "active": true,
-      "hwid": "43f5239ff6dba0582e96f5280c3d2c5708eca29eaaafdb828536c6a8179039a3",
-      "ipadresse": "1e2edccb11be57d7c26e7c977368720228668e1d98771c3593396f32643e7e4a",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-11T12:15:56+00:00"
+      "created": "2026-12-11T12:15:56+00:00",
+      "last_binding_reset": "2026-12-12T11:22:09+00:00"
     },
     {
       "key": "FDBU-RL9K-4P6L-8GXR",
