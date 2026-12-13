@@ -2465,9 +2465,10 @@
       "ipadresse": "564bd9f0221760d2f7b87ef0aa256103ace55ccb84b60e98e56d16f45e5f6bc4",
       "expires": "never",
       "created": "2026-12-01T20:41:57+00:00",
-      "rank": "free",
+      "rank": "premium",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": true
     },
     {
       "key": "JCCC-PXJG-74JX-HK6T",
