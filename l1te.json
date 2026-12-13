@@ -4083,6 +4083,20 @@
       "paid": true,
       "subscription": false,
       "layoutkeys": ""
+    },
+    {
+      "key": "ZXEZ-E2K3-FWZX-M5XR",
+      "discord": "1255137132721475729",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-13T11:07:34+00:00"
     }
   ]
 }
