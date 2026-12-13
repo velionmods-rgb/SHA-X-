@@ -862,13 +862,14 @@
       "key": "JKY2-3CQE-QS93-H3PG",
       "discord": "679828070043222023",
       "active": true,
-      "hwid": "bcbbad82ac7bd53bfdeae34cd1e57cafcd0d4b7fc9640a78f5bf96dd9b16a55f",
-      "ipadresse": "91d5c72f0a1ee4589c7000f739442412be642824121f3969af8d885e6e41be6e",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T19:36:40+00:00",
       "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "last_binding_reset": "2026-12-13T07:56:22+00:00"
     },
     {
       "key": "RHJ4-DJUW-MZQZ-3Z27",
