@@ -3540,15 +3540,16 @@
       "key": "GQQB-G9DW-566J-MBNA",
       "discord": "1394017037311017066",
       "active": true,
-      "hwid": "e70bfb4797c30f196d6154b33623f9b6420067c50937ff7b929c29ced7614a9a",
-      "ipadresse": "d2f5c8a23bfb7df2b55d4910bde02a8e4e8fa0d8d31d6445d13a931edba5786f",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-11T20:39:09+00:00"
+      "created": "2026-12-11T20:39:09+00:00",
+      "last_binding_reset": "2026-12-13T15:11:50+00:00"
     },
     {
       "key": "8FEN-DG5X-XXCQ-RMQF",
