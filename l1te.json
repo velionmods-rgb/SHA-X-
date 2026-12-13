@@ -4358,6 +4358,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-13T18:18:56+00:00"
+    },
+    {
+      "key": "BSKU-4LXQ-LRLF-LU7Z",
+      "discord": "1545585914351325275",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-13T18:19:19+00:00"
     }
   ]
 }
