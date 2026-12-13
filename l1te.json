@@ -511,13 +511,14 @@
       "key": "5AMF-R8XJ-F9ZT-8L74",
       "discord": "1557488042980282403",
       "active": true,
-      "hwid": "621ebd470dfa8faa648b6cf17feca66e81d5fde6c18c3e0b6c858490213c06f7",
-      "ipadresse": "fa7b800dbcb67fbce17db873443a2a5bdd644a07f7010c385bf95f6a7d9c42b9",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T07:53:11+00:00",
       "rank": "customer",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "last_binding_reset": "2026-12-13T19:35:40+00:00"
     },
     {
       "key": "K9EA-4GN8-TMHT-HJAL",
