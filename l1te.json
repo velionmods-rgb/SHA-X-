@@ -4070,6 +4070,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-13T09:50:05+00:00"
+    },
+    {
+      "key": "LQPB-JMVF-2Q0K-G5KH",
+      "discord": "1245819920026046504",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "premium",
+      "premium": true,
+      "paid": true,
+      "subscription": false,
+      "layoutkeys": ""
     }
   ]
 }
