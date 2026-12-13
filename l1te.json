@@ -3321,14 +3321,15 @@
       "key": "TFGF-7RRV-UA8Q-3VS5",
       "discord": "1571488043964047440",
       "active": true,
-      "hwid": "b49200a76e5c3e67c0f721b3bb438fc7ad4ddf8222075bd267c475405c285818",
-      "ipadresse": "5b243ae0bff23a9e4f5aaccdef88846142e90263bc5da850483363a2caf85891",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-08T20:58:03+00:00"
+      "created": "2026-12-08T20:58:03+00:00",
+      "last_binding_reset": "2026-12-13T12:24:46+00:00"
     },
     {
       "key": "88DF-F7H8-WQRL-4TN2",
