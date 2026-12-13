@@ -4126,6 +4126,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-13T11:37:53+00:00"
+    },
+    {
+      "key": "FTXQ-P79M-HNAN-LSDX",
+      "discord": "1523896294253531146",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-13T11:57:13+00:00"
     }
   ]
 }
