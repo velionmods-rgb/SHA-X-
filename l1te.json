@@ -1868,9 +1868,10 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-28T09:45:21+00:00",
-      "rank": "customer",
+      "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "ANEF-KLLD-W8LP-4VJ9",
