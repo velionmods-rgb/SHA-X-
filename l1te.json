@@ -3083,10 +3083,11 @@
       "hwid": "6beae27d32fa4aa8375fe0b968f3645792c95ac2cd2f0041c42ac8dbd333ecad",
       "ipadresse": "58386f2193898ffb3c3873884016bc537d5060a121809cb5afb9bb7b125cbdb9",
       "expires": "never",
-      "rank": "creator",
+      "rank": "free",
       "paid": false,
       "subscription": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "OY2W-MA2S-6XU8-GAAM",
