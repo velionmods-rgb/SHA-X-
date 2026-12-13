@@ -4352,15 +4352,16 @@
       "key": "JJRE-U7C2-BS6G-37HA",
       "discord": "1490356456128516096",
       "active": true,
-      "hwid": "8f6c3901d818d9d8f0bf5960cd4ef5c06c0173066f81cfde0890f6cf4d20637f",
-      "ipadresse": "a4e386a91b2bb0abc430015667fc51590b9b2d1135f251832dac4bfd2d03d0cb",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-13T18:18:56+00:00"
+      "created": "2026-12-13T18:18:56+00:00",
+      "last_binding_reset": "2026-12-13T20:22:37+00:00"
     },
     {
       "key": "BSKU-4LXQ-LRLF-LU7Z",
