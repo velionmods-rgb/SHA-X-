@@ -4041,6 +4041,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-13T05:35:53+00:00"
+    },
+    {
+      "key": "GANS-VHJ8-HKD5-JRRH",
+      "discord": "799269875901923358",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-13T09:26:49+00:00"
     }
   ]
 }
