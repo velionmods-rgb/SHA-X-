@@ -4185,6 +4185,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-13T12:26:17+00:00"
+    },
+    {
+      "key": "E9GM-LRGS-M24Q-L8P6",
+      "discord": "1497270205041082399",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-13T12:45:32+00:00"
     }
   ]
 }
