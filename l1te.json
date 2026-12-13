@@ -4170,6 +4170,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-13T12:14:35+00:00"
+    },
+    {
+      "key": "FUQU-9WCN-AMM9-CKPK",
+      "discord": "1578066172178468984",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-13T12:26:17+00:00"
     }
   ]
 }
