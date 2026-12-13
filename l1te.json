@@ -3997,15 +3997,16 @@
       "key": "TBH6-NZLY-UYR3-7Q7F",
       "discord": "1212399683985735721",
       "active": true,
-      "hwid": "e272c51f45c5da024bfdef3f35f4dc0a659007198cd5e347b7b512fc057b3750",
-      "ipadresse": "da19e68edb1aacc3e08a2aa0aa09ce79defae53a607a3c38f0ecba8c9ff11535",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-12T22:00:21+00:00"
+      "created": "2026-12-12T22:00:21+00:00",
+      "last_binding_reset": "2026-12-13T17:22:42+00:00"
     },
     {
       "key": "3HBG-PNQQ-5XZW-VYJB",
