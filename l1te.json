@@ -4240,6 +4240,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-13T13:55:04+00:00"
+    },
+    {
+      "key": "U2FL-4ZZG-TBWT-HLHH",
+      "discord": "981510727993008139",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "team",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-13T14:18:27+00:00"
     }
   ]
 }
