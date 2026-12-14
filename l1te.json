@@ -4533,6 +4533,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-14T07:59:22+00:00"
+    },
+    {
+      "key": "95Y9-2U4A-DY69-LUTC",
+      "discord": "1271319675938017372",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-14T09:10:55+00:00"
     }
   ]
 }
