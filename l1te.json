@@ -3964,7 +3964,7 @@
       "hwid": "5c4149ac8e948641d514a9fe6afb868d56eaf9f85d8a0f634193b84ccb3d8af6",
       "ipadresse": "abc9d7f1d706245205f43647bbe2c6c1faeaf21dadc0cca5325e460bb350e7f8",
       "expires": "never",
-      "rank": "free",
+      "rank": "customer",
       "premium": false,
       "paid": false,
       "subscription": false,
