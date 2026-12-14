@@ -4404,15 +4404,16 @@
       "key": "EPEV-GFPX-6VF8-EKEP",
       "discord": "1463920444116566064",
       "active": true,
-      "hwid": "6b54c4230045395f392cd5e5e72bb7220c88cce6ae366b8562e6421e3db423fa",
-      "ipadresse": "b374469496b9bd9b7998cbb358e6dd884e34468e0777b15eee82d7d8f7f31786",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-13T19:21:15+00:00"
+      "created": "2026-12-13T19:21:15+00:00",
+      "last_binding_reset": "2026-12-14T23:01:48+00:00"
     },
     {
       "key": "3Q4S-YEUS-VH5G-56LM",
