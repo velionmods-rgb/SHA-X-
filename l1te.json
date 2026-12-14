@@ -4444,15 +4444,16 @@
       "key": "2TNJ-MB6R-XPRW-552P",
       "discord": "1473737666272034930",
       "active": true,
-      "hwid": "c7449cf4931331c319662a9d494b1d0ebcb3213d062997152656f0394d344cbb",
-      "ipadresse": "2f95e519acc90fa2329f29222208bc4d4f8e712b5ee7a34fdfdf2afc704b6c52",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-14T00:29:44+00:00"
+      "created": "2026-12-14T00:29:44+00:00",
+      "last_binding_reset": "2026-12-14T15:28:57+00:00"
     },
     {
       "key": "HHJX-9GCZ-XWY6-RRN9",
