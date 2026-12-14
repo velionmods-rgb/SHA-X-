@@ -3733,15 +3733,16 @@
       "key": "684X-BNLF-BUEH-QRAD",
       "discord": "850198239441584178",
       "active": true,
-      "hwid": "416652f70282dfe878071d653a15c27017dac9c3d19fbb6dc64225f76dc13116",
-      "ipadresse": "e62d0f030c229f607dac8c989f2272a5951de84b69de4f0d41edb6196386ae8e",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-12T10:00:22+00:00"
+      "created": "2026-12-12T10:00:22+00:00",
+      "last_binding_reset": "2026-12-14T06:53:54+00:00"
     },
     {
       "key": "B2TR-BMQ9-3LE8-6LB8",
