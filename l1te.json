@@ -4545,15 +4545,16 @@
       "key": "95Y9-2U4A-DY69-LUTC",
       "discord": "1271319675938017372",
       "active": true,
-      "hwid": "f57036a70c2b1c863ebb671a5cf1cf86f4f8a19e6cc8940629837cd2d5477a4b",
-      "ipadresse": "b56793f3a87c26fa318e273f66f6f256c02407f084cbac463a4e6ebe16289eb2",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-14T09:10:55+00:00"
+      "created": "2026-12-14T09:10:55+00:00",
+      "last_binding_reset": "2026-12-14T20:46:19+00:00"
     },
     {
       "key": "REO5-ZWHY-BMM8-HK2Y",
