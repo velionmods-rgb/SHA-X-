@@ -4384,15 +4384,16 @@
       "key": "KJAE-KG89-2G8Y-33CS",
       "discord": "1563221338250944517",
       "active": true,
-      "hwid": "872f072ac1a8a8e0c473c7ad297caf684e755ade2baa012e13ad7527e32865c4",
-      "ipadresse": "b7897c2d955555bd3518c4f8dd22d350e629457634e505efcc449a5f74c31b3b",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "team",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-13T18:59:12+00:00"
+      "created": "2026-12-13T18:59:12+00:00",
+      "last_binding_reset": "2026-12-14T10:44:31+00:00"
     },
     {
       "key": "EPEV-GFPX-6VF8-EKEP",
