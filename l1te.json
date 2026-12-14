@@ -4566,6 +4566,20 @@
       "paid": false,
       "subscription": false,
       "layoutkeys": ""
+    },
+    {
+      "key": "Y6LR-WXKW-W66F-SAGN",
+      "discord": "1268194601739747461",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-14T16:05:25+00:00"
     }
   ]
 }
