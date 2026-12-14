@@ -2829,13 +2829,14 @@
       "key": "D5MU-CFPC-TC2Z-6MR2",
       "discord": "825220741376376893",
       "active": true,
-      "hwid": "880cac071ecb2e4ddc4215c9e8a0d478359e379ee7e794abb60ac8f718467eb3",
-      "ipadresse": "086e5f33a8e9272e26935d4d2f1999c2f228c213954aaee3d0826a8b598bae46",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "created": "2026-12-04T22:35:44+00:00",
       "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "last_binding_reset": "2026-12-14T21:16:28+00:00"
     },
     {
       "key": "37N3-HQBQ-2M52-T4QF",
