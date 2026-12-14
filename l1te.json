@@ -1774,13 +1774,14 @@
       "key": "D9UV-VCTX-B7Z8-TBY9",
       "discord": "950838095358590976",
       "active": true,
-      "hwid": "581106396ab9e6213f65af7f0e2b1fdc8258c0c4423d2ba66885c9633ef14343",
-      "ipadresse": "47ea088cbd3383857c080383bb2e06e3a99e921964fc7a41924df9f61c8fdcee",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "created": "2026-11-27T16:56:28+00:00",
       "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "last_binding_reset": "2026-12-14T15:26:10+00:00"
     },
     {
       "key": "KUPV-KTZ5-LJ2Y-U6T4",
