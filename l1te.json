@@ -222,13 +222,14 @@
       "key": "VEJ9-YCDW-A7X2-PK2E",
       "discord": "1259788075601756276",
       "active": true,
-      "hwid": "7dadd72c1c290acf00208005a70acc46430294cf92ded1e2812abd5a2a800080",
-      "ipadresse": "a931170125bda542f1a8b130506dc7487215166235154544250a26a38fa2283a",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "created": "2026-11-22T09:20:09+00:00",
       "rank": "team",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "last_binding_reset": "2026-12-15T12:13:54+00:00"
     },
     {
       "key": "AD39-ZL2M-QMS2-8FZ2",
