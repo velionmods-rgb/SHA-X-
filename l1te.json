@@ -4248,7 +4248,7 @@
     {
       "key": "BZWP-RV29-AHH3-AS7C",
       "discord": "1539391433482571789",
-      "active": false,
+      "active": true,
       "hwid": "",
       "ipadresse": "",
       "expires": "never",
