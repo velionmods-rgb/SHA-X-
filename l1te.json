@@ -4712,6 +4712,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-15T15:57:33+00:00"
+    },
+    {
+      "key": "HZZX-6ASL-B9FD-WMAF",
+      "discord": "1191673098316021871",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-15T16:38:00+00:00"
     }
   ]
 }
