@@ -66,9 +66,10 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-14T08:51:48+00:00",
-      "rank": "team",
+      "rank": "customer",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "EEGC-TWN6-URCL-ASX2",
