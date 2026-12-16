@@ -4495,15 +4495,16 @@
       "key": "RWVQ-5K3Z-6V58-Q7DW",
       "discord": "1581642671821426749",
       "active": true,
-      "hwid": "9784a83beb6e89a25d5dbfd07cf0ad865362bd2e825688f5997b3541407016d0",
-      "ipadresse": "3e5296a8a41eb998aa5299d7ecd317fe854c2b5332a5b02b79d53f818e4be730",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-14T03:42:18+00:00"
+      "created": "2026-12-14T03:42:18+00:00",
+      "last_binding_reset": "2026-12-16T11:30:32+00:00"
     },
     {
       "key": "2N72-TST6-SJER-EZQE",
