@@ -4942,6 +4942,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-16T20:10:15+00:00"
+    },
+    {
+      "key": "L4X6-HGF2-X4D3-KVXS",
+      "discord": "1562300572017631262",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-16T22:22:23+00:00"
     }
   ]
 }
