@@ -4928,6 +4928,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-16T19:12:32+00:00"
+    },
+    {
+      "key": "SFUG-39J5-FWPG-7V4W",
+      "discord": "1466898611064541418",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-16T20:10:15+00:00"
     }
   ]
 }
