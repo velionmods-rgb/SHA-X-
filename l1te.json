@@ -4787,6 +4787,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-16T05:44:18+00:00"
+    },
+    {
+      "key": "LGBF-GYJT-EHKN-R33M",
+      "discord": "1382009601045823498",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "customer",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-16T13:16:33+00:00"
     }
   ]
 }
