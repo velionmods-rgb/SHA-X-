@@ -3941,8 +3941,8 @@
       "key": "GDKT-9MZ9-VLNW-2MHH",
       "discord": "1464757732451287181",
       "active": true,
-      "hwid": "2b211d63c70c8a06c11072d3523ed02aef4f458953a766e4eeb21f8a3f439151",
-      "ipadresse": "218e5e210bccd0954b3de34cfb8012e83917837a975508c772d572b348a54fd2",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "team",
       "premium": false,
@@ -3950,7 +3950,7 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-12T15:21:24+00:00",
-      "last_binding_reset": "2026-12-12T16:11:16+00:00"
+      "last_binding_reset": "2026-12-16T10:44:16+00:00"
     },
     {
       "key": "2A7R-JP7W-HCBR-CUZU",
