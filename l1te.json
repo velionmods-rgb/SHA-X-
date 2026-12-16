@@ -4758,6 +4758,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-16T00:12:55+00:00"
+    },
+    {
+      "key": "LGEG-LE63-VGQP-423U",
+      "discord": "1241398321558585395",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-16T04:19:18+00:00"
     }
   ]
 }
