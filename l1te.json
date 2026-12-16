@@ -2257,9 +2257,10 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-29T19:28:38+00:00",
-      "rank": "customer",
+      "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "S8J5-86GP-AMVM-BC6V",
