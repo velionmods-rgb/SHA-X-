@@ -4772,6 +4772,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-16T04:19:18+00:00"
+    },
+    {
+      "key": "XTUV-KPNZ-ELRD-SSC3",
+      "discord": "963055465611292743",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-16T05:44:18+00:00"
     }
   ]
 }
