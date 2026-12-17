@@ -5055,6 +5055,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-17T15:06:41+00:00"
+    },
+    {
+      "key": "B3ZK-5KYY-5EAC-3EAT",
+      "discord": "922817078740795442",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-17T15:22:12+00:00"
     }
   ]
 }
