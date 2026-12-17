@@ -5013,6 +5013,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-17T12:24:12+00:00"
+    },
+    {
+      "key": "QGRX-J7P6-J7QC-6JG9",
+      "discord": "1571575003449659482",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-17T12:46:48+00:00"
     }
   ]
 }
