@@ -1086,13 +1086,14 @@
       "key": "RTRU-HWSN-G339-GLW9",
       "discord": "793800253261611018",
       "active": true,
-      "hwid": "bb71f3a6906f63a72c7349bffd212912d45343e9680628be5ca880b6c6fbd160",
-      "ipadresse": "4d21b075b2c85084000fd5d17611749d65de285981133e7c1d313149d528cc82",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "created": "2026-11-24T11:42:17+00:00",
       "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "last_binding_reset": "2026-12-17T06:47:46+00:00"
     },
     {
       "key": "599M-9M9V-CM37-88YK",
