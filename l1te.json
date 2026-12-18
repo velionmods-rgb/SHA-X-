@@ -5154,6 +5154,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-17T21:13:46+00:00"
+    },
+    {
+      "key": "LQ3M-MGYG-BCS3-57SV",
+      "discord": "1236706272192233564",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-18T07:42:50+00:00"
     }
   ]
 }
