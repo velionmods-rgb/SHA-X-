@@ -5267,6 +5267,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-18T18:53:40+00:00"
+    },
+    {
+      "key": "ZCA8-72LC-5N6N-FPMK",
+      "discord": "1454174048862077084",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-18T20:53:04+00:00"
     }
   ]
 }
