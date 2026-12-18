@@ -3633,7 +3633,7 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "never",
-      "rank": "customer",
+      "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
