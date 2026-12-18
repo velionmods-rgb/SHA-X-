@@ -5168,6 +5168,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-18T07:42:50+00:00"
+    },
+    {
+      "key": "G37Y-GLYN-6NJL-UXUE",
+      "discord": "1580902864069464064",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "customer",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-18T08:04:48+00:00"
     }
   ]
 }
