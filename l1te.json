@@ -3173,11 +3173,12 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "never",
-      "rank": "team",
+      "rank": "free",
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-08T08:52:48+00:00"
+      "created": "2026-12-08T08:52:48+00:00",
+      "premium": false
     },
     {
       "key": "WNQD-R2N8-F38E-HF6V",
