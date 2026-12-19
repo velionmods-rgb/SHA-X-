@@ -5511,9 +5511,9 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "never",
-      "rank": "premium",
-      "premium": true,
-      "paid": false,
+      "rank": "free",
+      "premium": false,
+      "paid": true,
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-19T18:23:00+00:00"
