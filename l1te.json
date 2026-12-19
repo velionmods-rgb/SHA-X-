@@ -5417,6 +5417,20 @@
       "expires": "2026-12-22 12:26:04",
       "premium": false,
       "rank": "creator"
+    },
+    {
+      "key": "USGQ-NA87-DL9B-XNKE",
+      "discord": "1213405784155881513",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-19T14:14:53+00:00"
     }
   ]
 }
