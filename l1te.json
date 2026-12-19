@@ -5337,6 +5337,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-19T02:42:13+00:00"
+    },
+    {
+      "key": "GMKZ-CK9E-8WX8-RJ36",
+      "discord": "1461111359625236662",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-19T04:42:02+00:00"
     }
   ]
 }
