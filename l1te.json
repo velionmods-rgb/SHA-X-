@@ -5309,6 +5309,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-19T00:45:13+00:00"
+    },
+    {
+      "key": "UVEZ-XP75-EXWG-6Y2U",
+      "discord": "1285358527820337274",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-19T02:17:49+00:00"
     }
   ]
 }
