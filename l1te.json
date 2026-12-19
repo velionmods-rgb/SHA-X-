@@ -5365,6 +5365,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-19T07:14:07+00:00"
+    },
+    {
+      "key": "JDRD-YZKQ-7JUZ-GG89",
+      "discord": "1539215830250688596",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-19T07:36:35+00:00"
     }
   ]
 }
