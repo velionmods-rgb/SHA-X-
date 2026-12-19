@@ -5414,7 +5414,9 @@
       "active": true,
       "hwid": "",
       "ipadresse": "",
-      "expires": "2026-12-22 12:26:04"
+      "expires": "2026-12-22 12:26:04",
+      "premium": false,
+      "rank": "creator"
     }
   ]
 }
