@@ -2186,9 +2186,10 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-29T12:21:10+00:00",
-      "rank": "team",
+      "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "4ZWE-S2CY-K23A-VPAM",
