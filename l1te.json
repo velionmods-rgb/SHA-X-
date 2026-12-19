@@ -5587,6 +5587,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-19T20:27:33+00:00"
+    },
+    {
+      "key": "G7W2-SUJU-7BRD-QHAR",
+      "discord": "1442940452834771064",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-19T20:38:30+00:00"
     }
   ]
 }
