@@ -765,7 +765,7 @@
       "lumberjack": true,
       "trucker": true,
       "electrican": true,
-      "active": true,
+      "active": false,
       "hwid": "",
       "ipadresse": "",
       "expires": "2026-12-23 15:51:17"
