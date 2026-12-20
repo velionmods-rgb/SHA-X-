@@ -5728,6 +5728,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-20T13:33:15+00:00"
+    },
+    {
+      "key": "E34K-9P6X-Q0WZ-EHLQ",
+      "discord": "1228653723706724395",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "premium",
+      "premium": true,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": ""
     }
   ]
 }
