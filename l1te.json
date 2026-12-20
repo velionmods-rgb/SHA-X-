@@ -5780,6 +5780,20 @@
       "expires": "2026-12-23 16:14:44",
       "premium": false,
       "rank": "team"
+    },
+    {
+      "key": "9M2J-JGJV-WRFC-E8DJ",
+      "discord": "1525530893983289507",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "customer",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-20T16:27:11+00:00"
     }
   ]
 }
