@@ -5699,6 +5699,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-20T09:28:33+00:00"
+    },
+    {
+      "key": "9VRA-F297-4A72-UV7T",
+      "discord": "1450885280885248175",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-20T10:20:14+00:00"
     }
   ]
 }
