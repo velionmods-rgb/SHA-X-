@@ -5741,6 +5741,20 @@
       "paid": false,
       "subscription": false,
       "layoutkeys": ""
+    },
+    {
+      "key": "9QT3-PM5B-2B4D-JGRQ",
+      "discord": "1215716308344381461",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-20T15:13:33+00:00"
     }
   ]
 }
