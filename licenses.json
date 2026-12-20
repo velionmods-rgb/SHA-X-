@@ -755,6 +755,20 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "never"
+    },
+    {
+      "key": "BYPD-6MZW-WEVM",
+      "discord": "1048647374974763038",
+      "fishing": true,
+      "oil": true,
+      "mining": true,
+      "lumberjack": true,
+      "trucker": true,
+      "electrican": true,
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "2026-12-23 15:51:17"
     }
   ]
 }
