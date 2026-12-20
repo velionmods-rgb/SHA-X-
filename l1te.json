@@ -5714,6 +5714,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-20T10:20:14+00:00"
+    },
+    {
+      "key": "LEYZ-HJBW-N4EA-LWC2",
+      "discord": "1583870631265706036",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-20T13:33:15+00:00"
     }
   ]
 }
