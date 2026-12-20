@@ -5822,6 +5822,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-20T20:34:21+00:00"
+    },
+    {
+      "key": "86MQ-4TUS-GFQC-9VQQ",
+      "discord": "1584258929632747668",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-20T20:38:20+00:00"
     }
   ]
 }
