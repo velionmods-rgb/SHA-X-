@@ -6005,6 +6005,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-21T17:37:17+00:00"
+    },
+    {
+      "key": "FUXH-UTLL-5NCN-SJV6",
+      "discord": "1177648148794064917",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-21T17:49:26+00:00"
     }
   ]
 }
