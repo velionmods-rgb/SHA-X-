@@ -3346,12 +3346,13 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "never",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-08T20:58:03+00:00",
-      "last_binding_reset": "2026-12-13T12:24:46+00:00"
+      "last_binding_reset": "2026-12-13T12:24:46+00:00",
+      "premium": false
     },
     {
       "key": "88DF-F7H8-WQRL-4TN2",
