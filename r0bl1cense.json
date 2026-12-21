@@ -396,6 +396,14 @@
       "hwid": "187acf54cc71da2aa9bdab772214602e3edf5c459245ec132c41e960bd500ca3",
       "ipadresse": "",
       "expires": "2026-12-22 15:00:00"
+    },
+    {
+      "key": "FS3D-DBAE-TVU0",
+      "discord": "878175328806252544",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "2026-12-24 17:07:45"
     }
   ]
 }
