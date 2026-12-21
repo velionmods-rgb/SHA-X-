@@ -5977,6 +5977,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-21T16:17:00+00:00"
+    },
+    {
+      "key": "P96C-R8VV-DEYH-K8RS",
+      "discord": "1370474325114753075",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-21T16:22:43+00:00"
     }
   ]
 }
