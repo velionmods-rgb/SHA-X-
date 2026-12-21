@@ -5892,6 +5892,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-21T00:42:47+00:00"
+    },
+    {
+      "key": "DQSU-Z5VS-38EN-225Z",
+      "discord": "1519769314465550428",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-21T06:48:49+00:00"
     }
   ]
 }
