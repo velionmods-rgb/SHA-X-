@@ -773,7 +773,7 @@
     {
       "key": "A9DB-X6L6-GS2M",
       "discord": "672125532833579008",
-      "fishing": false,
+      "fishing": true,
       "oil": false,
       "mining": false,
       "lumberjack": false,
