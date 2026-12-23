@@ -4607,15 +4607,16 @@
       "key": "CM4G-ET82-339A-P2SQ",
       "discord": "1394230439224279083",
       "active": true,
-      "hwid": "cbb0b905f0c10459bd84d61d6fe9eea904460409177391e6bff894db3a267f6c",
-      "ipadresse": "7b88c54faf5083e583b87f249700e0638c95cd2c2bf3f9addcad15609fb73da0",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-14T19:46:15+00:00"
+      "created": "2026-12-14T19:46:15+00:00",
+      "last_binding_reset": "2026-12-23T11:23:04+00:00"
     },
     {
       "key": "3DPA-2ZUE-FBJU-7GHY",
