@@ -6188,6 +6188,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-22T22:36:42+00:00"
+    },
+    {
+      "key": "UYGA-MB55-SGGG-X3LV",
+      "discord": "1581408443242385526",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-23T00:20:27+00:00"
     }
   ]
 }
