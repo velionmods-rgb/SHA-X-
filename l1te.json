@@ -6325,6 +6325,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-23T20:52:14+00:00"
+    },
+    {
+      "key": "6C6H-A7D4-P5A6-NAHH",
+      "discord": "1467121021789278258",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-23T20:54:55+00:00"
     }
   ]
 }
