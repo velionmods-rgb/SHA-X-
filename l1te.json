@@ -6245,6 +6245,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-23T09:32:33+00:00"
+    },
+    {
+      "key": "J27H-NPQS-CVV6-PP3P",
+      "discord": "1483717869287116860",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-23T12:13:05+00:00"
     }
   ]
 }
