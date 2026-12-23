@@ -6283,6 +6283,20 @@
       "expires": "2026-12-26 19:08:34",
       "premium": false,
       "rank": "creator"
+    },
+    {
+      "key": "LXA5-TF3W-3CZX-7YTY",
+      "discord": "1235335676237447250",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-23T19:42:29+00:00"
     }
   ]
 }
