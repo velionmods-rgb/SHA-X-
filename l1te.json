@@ -776,9 +776,10 @@
       "ipadresse": "c4d81a25e8c6d0b742e17bd85c80fc4879c4fee7d75eec3cf405d20f263a8f42",
       "expires": "never",
       "created": "2026-11-23T15:26:09+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "4CRZ-27ZP-B2XF-XXYL",
