@@ -6280,7 +6280,9 @@
       "active": true,
       "hwid": "",
       "ipadresse": "",
-      "expires": "2026-12-26 19:08:34"
+      "expires": "2026-12-26 19:08:34",
+      "premium": false,
+      "rank": "creator"
     }
   ]
 }
