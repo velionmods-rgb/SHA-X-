@@ -6368,6 +6368,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-24T03:31:42+00:00"
+    },
+    {
+      "key": "AC79-WMXG-FD8P-BKSM",
+      "discord": "422324629819097088",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-24T04:14:18+00:00"
     }
   ]
 }
