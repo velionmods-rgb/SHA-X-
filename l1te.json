@@ -3681,15 +3681,16 @@
       "key": "K3PL-GPTV-TW5D-CAEL",
       "discord": "1569434419998101521",
       "active": true,
-      "hwid": "86ec04786f529653f07686c4a3020b317cf41854f53333bc91dfc617a157733a",
-      "ipadresse": "83eb282025254a6cce1aaf12d639daa52ac24932a684aff7e36d4f414c552665",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "rank": "free",
       "premium": false,
       "paid": false,
       "subscription": false,
       "layoutkeys": "",
-      "created": "2026-12-12T05:46:30+00:00"
+      "created": "2026-12-12T05:46:30+00:00",
+      "last_binding_reset": "2026-12-24T21:36:05+00:00"
     },
     {
       "key": "XLVY-UUFW-R5M3-B7FH",
