@@ -6466,6 +6466,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-24T09:57:12+00:00"
+    },
+    {
+      "key": "EBZ6-L48Q-XYSN-UABT",
+      "discord": "1333146601044050032",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-24T18:48:25+00:00"
     }
   ]
 }
