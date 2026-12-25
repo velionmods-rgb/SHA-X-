@@ -6572,7 +6572,9 @@
       "active": true,
       "hwid": "",
       "ipadresse": "",
-      "expires": "2026-12-28 04:38:07"
+      "expires": "2026-12-28 04:38:07",
+      "premium": false,
+      "rank": "creator"
     }
   ]
 }
