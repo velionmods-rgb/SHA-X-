@@ -823,13 +823,14 @@
       "key": "SQEU-AHJW-LT5Z-XUE5",
       "discord": "1157678146204733510",
       "active": true,
-      "hwid": "6b8a107aa273043396b6442ec8b7643ee745114d5885c4d1549abf6f7db11827",
-      "ipadresse": "ca59b7654c846d1cc99a0e83a29708ad7c153f8bdc68967c7a6fd493532cee04",
+      "hwid": "",
+      "ipadresse": "",
       "expires": "never",
       "created": "2026-11-23T17:16:49+00:00",
       "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "last_binding_reset": "2026-12-25T18:36:17+00:00"
     },
     {
       "key": "3HVH-58ZD-XZSG-UJRZ",
