@@ -6575,6 +6575,20 @@
       "expires": "2026-12-28 04:38:07",
       "premium": false,
       "rank": "creator"
+    },
+    {
+      "key": "QLC9-NUX7-AM2L-GRBY",
+      "discord": "1525557381860425849",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-25T07:12:58+00:00"
     }
   ]
 }
