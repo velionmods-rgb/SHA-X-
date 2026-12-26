@@ -6718,6 +6718,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-26T10:40:04+00:00"
+    },
+    {
+      "key": "X3FY-6DER-FQH9-KFRX",
+      "discord": "1578530744152625192",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-26T17:34:49+00:00"
     }
   ],
   "subscriptions": "off"
