@@ -6860,6 +6860,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-27T10:12:57+00:00"
+    },
+    {
+      "key": "NACZ-NLK9-JV9F-2MBD",
+      "discord": "1577054829975568566",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-27T11:15:49+00:00"
     }
   ],
   "subscriptions": "off"
