@@ -7016,6 +7016,19 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-27T23:09:15+00:00"
+    },
+    {
+      "key": "CHGW-OPX3-IOMK-J83J",
+      "discord": "1540386363222794321",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": ""
     }
   ],
   "subscriptions": "off"
