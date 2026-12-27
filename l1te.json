@@ -1949,9 +1949,10 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-28T12:49:31+00:00",
-      "rank": "customer",
+      "rank": "free",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "94EA-22H8-PGDE-V3UD",
