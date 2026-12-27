@@ -6788,6 +6788,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-26T23:21:32+00:00"
+    },
+    {
+      "key": "L5BV-VV8U-JN3L-WBG9",
+      "discord": "1465782782805672047",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-27T04:12:53+00:00"
     }
   ],
   "subscriptions": "off"
