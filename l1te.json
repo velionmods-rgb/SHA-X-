@@ -6930,6 +6930,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-27T14:27:31+00:00"
+    },
+    {
+      "key": "K75T-4AMV-MW7J-2KN5",
+      "discord": "1199413983174737950",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-27T15:04:22+00:00"
     }
   ],
   "subscriptions": "off"
