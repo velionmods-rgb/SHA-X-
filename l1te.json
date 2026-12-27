@@ -6846,6 +6846,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-27T07:57:06+00:00"
+    },
+    {
+      "key": "L4JD-QMFL-7NET-RD7G",
+      "discord": "1321933719409528874",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-27T10:12:57+00:00"
     }
   ],
   "subscriptions": "off"
