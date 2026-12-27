@@ -6874,6 +6874,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-27T11:15:49+00:00"
+    },
+    {
+      "key": "Z7PA-AZC6-5ZX4-KTFS",
+      "discord": "756167100896247888",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-27T11:30:38+00:00"
     }
   ],
   "subscriptions": "off"
