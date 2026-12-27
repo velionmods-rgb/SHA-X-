@@ -6817,6 +6817,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-27T04:25:39+00:00"
+    },
+    {
+      "key": "FC9K-NJUN-GX3K-XKEN",
+      "discord": "1271906802866458684",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-27T07:19:27+00:00"
     }
   ],
   "subscriptions": "off"
