@@ -6916,6 +6916,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-27T13:43:43+00:00"
+    },
+    {
+      "key": "PBCE-2GS3-GWR9-WPKP",
+      "discord": "1500364609536659476",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-27T14:27:31+00:00"
     }
   ],
   "subscriptions": "off"
