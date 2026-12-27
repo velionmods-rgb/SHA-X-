@@ -6988,6 +6988,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-27T21:31:47+00:00"
+    },
+    {
+      "key": "M8AX-9UQC-RVBN-N6PR",
+      "discord": "1477911288297553973",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-27T22:04:00+00:00"
     }
   ],
   "subscriptions": "off"
