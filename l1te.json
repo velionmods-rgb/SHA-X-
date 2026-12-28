@@ -7029,6 +7029,20 @@
       "paid": false,
       "subscription": false,
       "layoutkeys": ""
+    },
+    {
+      "key": "2XNF-R49R-L8VM-Z9J9",
+      "discord": "1516276058670764055",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-28T06:20:31+00:00"
     }
   ],
   "subscriptions": "off"
