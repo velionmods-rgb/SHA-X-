@@ -1874,9 +1874,10 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-28T05:42:57+00:00",
-      "rank": "free",
+      "rank": "team",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "DR9R-Q9EU-6KPK-QYGU",
