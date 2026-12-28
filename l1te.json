@@ -7142,6 +7142,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-28T18:56:18+00:00"
+    },
+    {
+      "key": "BRVZ-QYWT-NCS4-NVGL",
+      "discord": "1350216309090160641",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-28T20:56:54+00:00"
     }
   ],
   "subscriptions": "off"
