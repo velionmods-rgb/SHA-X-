@@ -7156,6 +7156,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-28T20:56:54+00:00"
+    },
+    {
+      "key": "29RA-7Q9N-KGWQ-UMNH",
+      "discord": "637908618595008539",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "customer",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-28T21:23:22+00:00"
     }
   ],
   "subscriptions": "off"
