@@ -7057,6 +7057,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-28T08:43:14+00:00"
+    },
+    {
+      "key": "7HLZ-ZPZ5-2YEK-J5UJ",
+      "discord": "1260334143380914330",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-28T09:56:39+00:00"
     }
   ],
   "subscriptions": "off"
