@@ -7043,6 +7043,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-28T06:20:31+00:00"
+    },
+    {
+      "key": "ZL5L-U8VM-7EPN-47L7",
+      "discord": "1575737165223166033",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-28T08:43:14+00:00"
     }
   ],
   "subscriptions": "off"
