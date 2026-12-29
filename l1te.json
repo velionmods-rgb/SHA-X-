@@ -7264,6 +7264,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-29T17:04:18+00:00"
+    },
+    {
+      "key": "ZJJ7-S9P7-WXRE-PMCJ",
+      "discord": "1421849749904031805",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-29T17:22:52+00:00"
     }
   ],
   "subscriptions": "off"
