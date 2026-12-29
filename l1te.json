@@ -7292,6 +7292,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-29T19:25:39+00:00"
+    },
+    {
+      "key": "MGLP-BV66-7ZRK-XVEX",
+      "discord": "1502700355908141096",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-29T20:04:06+00:00"
     }
   ],
   "subscriptions": "off"
