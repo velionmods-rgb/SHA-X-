@@ -7250,6 +7250,20 @@
       "expires": "2027-01-01 16:27:29",
       "premium": false,
       "rank": "creator"
+    },
+    {
+      "key": "44L4-JYF6-A4A7-V735",
+      "discord": "1374292149532889159",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-29T17:04:18+00:00"
     }
   ],
   "subscriptions": "off"
