@@ -7198,6 +7198,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-29T01:36:44+00:00"
+    },
+    {
+      "key": "SVTY-6H6S-L7A7-6BLH",
+      "discord": "1507125711159427132",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-29T02:21:21+00:00"
     }
   ],
   "subscriptions": "off"
