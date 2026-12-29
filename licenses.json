@@ -802,7 +802,7 @@
       "key": "QM1D-8GLK-XZYS",
       "discord": "548867739230666763",
       "fishing": true,
-      "oil": false,
+      "oil": true,
       "mining": false,
       "lumberjack": false,
       "trucker": false,
