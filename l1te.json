@@ -7247,7 +7247,9 @@
       "active": true,
       "hwid": "",
       "ipadresse": "",
-      "expires": "2027-01-01 16:27:29"
+      "expires": "2027-01-01 16:27:29",
+      "premium": false,
+      "rank": "creator"
     }
   ],
   "subscriptions": "off"
