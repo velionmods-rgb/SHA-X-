@@ -7321,6 +7321,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-29T20:57:36+00:00"
+    },
+    {
+      "key": "JJZM-NWQM-R8XP-AUAL",
+      "discord": "868958688407347270",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-30T02:43:24+00:00"
     }
   ],
   "subscriptions": "off"
