@@ -7377,6 +7377,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-30T13:27:28+00:00"
+    },
+    {
+      "key": "SQDL-SQAX-THCG-3K8C",
+      "discord": "1459267704660955289",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-30T16:06:15+00:00"
     }
   ],
   "subscriptions": "off"
