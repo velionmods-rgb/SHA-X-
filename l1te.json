@@ -7560,6 +7560,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-31T20:16:38+00:00"
+    },
+    {
+      "key": "24XN-C9PD-FWKM-ZB97",
+      "discord": "1230927196562915353",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-31T23:09:01+00:00"
     }
   ],
   "subscriptions": "off"
