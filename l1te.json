@@ -7517,6 +7517,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-31T14:39:50+00:00"
+    },
+    {
+      "key": "JK8T-ZCQE-6PKG-SHKR",
+      "discord": "1254646486285946892",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-31T14:42:56+00:00"
     }
   ],
   "subscriptions": "off"
