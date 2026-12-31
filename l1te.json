@@ -7461,6 +7461,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2026-12-31T08:02:34+00:00"
+    },
+    {
+      "key": "2D7K-RN8Z-796H-VSZP",
+      "discord": "1021372345279053866",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2026-12-31T08:56:18+00:00"
     }
   ],
   "subscriptions": "off"
