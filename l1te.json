@@ -339,9 +339,10 @@
       "ipadresse": "",
       "expires": "never",
       "created": "2026-11-22T12:23:55+00:00",
-      "rank": "free",
+      "rank": "customer",
       "paid": false,
-      "layoutkeys": ""
+      "layoutkeys": "",
+      "premium": false
     },
     {
       "key": "FS55-SQ3R-HKTS-P6TU",
