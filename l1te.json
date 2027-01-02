@@ -7826,6 +7826,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2027-01-02T09:58:43+00:00"
+    },
+    {
+      "key": "3RN6-KVLV-5VF9-G7SR",
+      "discord": "659301351490322471",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2027-01-02T11:28:01+00:00"
     }
   ],
   "subscriptions": "off"
