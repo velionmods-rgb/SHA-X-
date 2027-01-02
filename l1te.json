@@ -7798,6 +7798,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2027-01-02T04:07:42+00:00"
+    },
+    {
+      "key": "8BAE-ZNHQ-LSBU-58Y2",
+      "discord": "926938182988202016",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2027-01-02T05:03:28+00:00"
     }
   ],
   "subscriptions": "off"
