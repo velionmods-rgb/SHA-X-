@@ -811,6 +811,20 @@
       "hwid": "",
       "ipadresse": "",
       "expires": "never"
+    },
+    {
+      "key": "J251-9LM0-3C6N",
+      "discord": "1563221338250944517",
+      "fishing": true,
+      "oil": true,
+      "mining": true,
+      "lumberjack": true,
+      "trucker": true,
+      "electrican": true,
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "2027-01-09 17:18:52"
     }
   ]
 }
