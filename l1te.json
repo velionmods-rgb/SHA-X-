@@ -7812,6 +7812,20 @@
       "subscription": false,
       "layoutkeys": "",
       "created": "2027-01-02T05:03:28+00:00"
+    },
+    {
+      "key": "AZQJ-YBYZ-E72C-QXQL",
+      "discord": "708188543935316020",
+      "active": true,
+      "hwid": "",
+      "ipadresse": "",
+      "expires": "never",
+      "rank": "free",
+      "premium": false,
+      "paid": false,
+      "subscription": false,
+      "layoutkeys": "",
+      "created": "2027-01-02T09:58:43+00:00"
     }
   ],
   "subscriptions": "off"
